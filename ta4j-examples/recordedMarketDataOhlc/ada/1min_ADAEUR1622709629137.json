@@ -1,0 +1,6791 @@
+{
+  "name": "ADA/EUR(ta4j-ichimoku)_1622707610835",
+  "ohlc": [
+    {
+      "endTime": 1622664480000,
+      "openPrice": 1.464826,
+      "highPrice": 1.464826,
+      "lowPrice": 1.464826,
+      "closePrice": 1.464826,
+      "volume": 16.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622664540000,
+      "openPrice": 1.463965,
+      "highPrice": 1.463965,
+      "lowPrice": 1.463027,
+      "closePrice": 1.463260,
+      "volume": 10592.51665170,
+      "amount": 0
+    },
+    {
+      "endTime": 1622664600000,
+      "openPrice": 1.461273,
+      "highPrice": 1.461273,
+      "lowPrice": 1.459245,
+      "closePrice": 1.459245,
+      "volume": 1891.63753198,
+      "amount": 0
+    },
+    {
+      "endTime": 1622664660000,
+      "openPrice": 1.452837,
+      "highPrice": 1.453323,
+      "lowPrice": 1.452000,
+      "closePrice": 1.453221,
+      "volume": 409.82065904,
+      "amount": 0
+    },
+    {
+      "endTime": 1622664720000,
+      "openPrice": 1.452739,
+      "highPrice": 1.454392,
+      "lowPrice": 1.452449,
+      "closePrice": 1.452449,
+      "volume": 14591.00000001,
+      "amount": 0
+    },
+    {
+      "endTime": 1622664780000,
+      "openPrice": 1.453687,
+      "highPrice": 1.453940,
+      "lowPrice": 1.453015,
+      "closePrice": 1.453370,
+      "volume": 6581.83606720,
+      "amount": 0
+    },
+    {
+      "endTime": 1622664840000,
+      "openPrice": 1.452970,
+      "highPrice": 1.452999,
+      "lowPrice": 1.452970,
+      "closePrice": 1.452999,
+      "volume": 60.55208260,
+      "amount": 0
+    },
+    {
+      "endTime": 1622664900000,
+      "openPrice": 1.452999,
+      "highPrice": 1.455553,
+      "lowPrice": 1.452999,
+      "closePrice": 1.453952,
+      "volume": 1801.72734682,
+      "amount": 0
+    },
+    {
+      "endTime": 1622664960000,
+      "openPrice": 1.456866,
+      "highPrice": 1.456866,
+      "lowPrice": 1.451988,
+      "closePrice": 1.451988,
+      "volume": 72.60587500,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665020000,
+      "openPrice": 1.451455,
+      "highPrice": 1.451455,
+      "lowPrice": 1.450000,
+      "closePrice": 1.450000,
+      "volume": 20595.46254164,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665080000,
+      "openPrice": 1.450000,
+      "highPrice": 1.450409,
+      "lowPrice": 1.450000,
+      "closePrice": 1.450225,
+      "volume": 9414.11183995,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665140000,
+      "openPrice": 1.450000,
+      "highPrice": 1.450000,
+      "lowPrice": 1.445435,
+      "closePrice": 1.445435,
+      "volume": 41024.22501863,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665200000,
+      "openPrice": 1.445749,
+      "highPrice": 1.446334,
+      "lowPrice": 1.445016,
+      "closePrice": 1.446093,
+      "volume": 1840.41713826,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665260000,
+      "openPrice": 1.445451,
+      "highPrice": 1.447613,
+      "lowPrice": 1.445010,
+      "closePrice": 1.447488,
+      "volume": 11746.31914002,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665320000,
+      "openPrice": 1.448621,
+      "highPrice": 1.448621,
+      "lowPrice": 1.445499,
+      "closePrice": 1.445499,
+      "volume": 1811.88491445,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665380000,
+      "openPrice": 1.445500,
+      "highPrice": 1.445500,
+      "lowPrice": 1.445499,
+      "closePrice": 1.445500,
+      "volume": 2533.52536120,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665440000,
+      "openPrice": 1.446999,
+      "highPrice": 1.448135,
+      "lowPrice": 1.446955,
+      "closePrice": 1.447101,
+      "volume": 757.55107954,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665500000,
+      "openPrice": 1.446764,
+      "highPrice": 1.446764,
+      "lowPrice": 1.446764,
+      "closePrice": 1.446764,
+      "volume": 1121.12993966,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665560000,
+      "openPrice": 1.446727,
+      "highPrice": 1.446899,
+      "lowPrice": 1.446727,
+      "closePrice": 1.446899,
+      "volume": 678.49498915,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665620000,
+      "openPrice": 1.446899,
+      "highPrice": 1.448382,
+      "lowPrice": 1.446899,
+      "closePrice": 1.448382,
+      "volume": 1445.27797317,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665680000,
+      "openPrice": 1.447827,
+      "highPrice": 1.448641,
+      "lowPrice": 1.447827,
+      "closePrice": 1.448420,
+      "volume": 1188.80402695,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665740000,
+      "openPrice": 1.448997,
+      "highPrice": 1.449649,
+      "lowPrice": 1.448500,
+      "closePrice": 1.448500,
+      "volume": 277.22822537,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665800000,
+      "openPrice": 1.448501,
+      "highPrice": 1.448501,
+      "lowPrice": 1.448500,
+      "closePrice": 1.448501,
+      "volume": 741.38819915,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665860000,
+      "openPrice": 1.448500,
+      "highPrice": 1.448500,
+      "lowPrice": 1.445854,
+      "closePrice": 1.445854,
+      "volume": 33669.11081867,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665920000,
+      "openPrice": 1.445854,
+      "highPrice": 1.445854,
+      "lowPrice": 1.445854,
+      "closePrice": 1.445854,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622665980000,
+      "openPrice": 1.446709,
+      "highPrice": 1.446757,
+      "lowPrice": 1.444469,
+      "closePrice": 1.444692,
+      "volume": 5128.54647290,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666040000,
+      "openPrice": 1.444840,
+      "highPrice": 1.444840,
+      "lowPrice": 1.440100,
+      "closePrice": 1.440322,
+      "volume": 28366.07380278,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666100000,
+      "openPrice": 1.440863,
+      "highPrice": 1.440863,
+      "lowPrice": 1.440100,
+      "closePrice": 1.440101,
+      "volume": 23822.12535450,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666160000,
+      "openPrice": 1.440100,
+      "highPrice": 1.443342,
+      "lowPrice": 1.440000,
+      "closePrice": 1.441292,
+      "volume": 23321.43174377,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666220000,
+      "openPrice": 1.442270,
+      "highPrice": 1.442744,
+      "lowPrice": 1.442240,
+      "closePrice": 1.442744,
+      "volume": 10020.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666280000,
+      "openPrice": 1.442700,
+      "highPrice": 1.442708,
+      "lowPrice": 1.441695,
+      "closePrice": 1.442579,
+      "volume": 8297.93521096,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666340000,
+      "openPrice": 1.442116,
+      "highPrice": 1.442123,
+      "lowPrice": 1.441258,
+      "closePrice": 1.441258,
+      "volume": 4257.41076022,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666400000,
+      "openPrice": 1.442201,
+      "highPrice": 1.443747,
+      "lowPrice": 1.442200,
+      "closePrice": 1.443747,
+      "volume": 3367.81937965,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666460000,
+      "openPrice": 1.444154,
+      "highPrice": 1.444946,
+      "lowPrice": 1.442000,
+      "closePrice": 1.442000,
+      "volume": 1444.41150496,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666520000,
+      "openPrice": 1.441056,
+      "highPrice": 1.441056,
+      "lowPrice": 1.440787,
+      "closePrice": 1.440787,
+      "volume": 1363.25964178,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666580000,
+      "openPrice": 1.440911,
+      "highPrice": 1.441698,
+      "lowPrice": 1.440593,
+      "closePrice": 1.440593,
+      "volume": 274.68664461,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666640000,
+      "openPrice": 1.441380,
+      "highPrice": 1.441380,
+      "lowPrice": 1.440929,
+      "closePrice": 1.440929,
+      "volume": 855.50145000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666700000,
+      "openPrice": 1.440097,
+      "highPrice": 1.441399,
+      "lowPrice": 1.440000,
+      "closePrice": 1.441399,
+      "volume": 1491.89924904,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666760000,
+      "openPrice": 1.440600,
+      "highPrice": 1.441946,
+      "lowPrice": 1.440600,
+      "closePrice": 1.441367,
+      "volume": 835.62424400,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666820000,
+      "openPrice": 1.441799,
+      "highPrice": 1.442680,
+      "lowPrice": 1.441672,
+      "closePrice": 1.441672,
+      "volume": 1874.07562464,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666880000,
+      "openPrice": 1.441126,
+      "highPrice": 1.441580,
+      "lowPrice": 1.441126,
+      "closePrice": 1.441580,
+      "volume": 87.65869000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622666940000,
+      "openPrice": 1.440895,
+      "highPrice": 1.444332,
+      "lowPrice": 1.440895,
+      "closePrice": 1.444332,
+      "volume": 377.35352424,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667000000,
+      "openPrice": 1.443449,
+      "highPrice": 1.443449,
+      "lowPrice": 1.441694,
+      "closePrice": 1.442443,
+      "volume": 1032.93129400,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667060000,
+      "openPrice": 1.442389,
+      "highPrice": 1.442884,
+      "lowPrice": 1.442087,
+      "closePrice": 1.442087,
+      "volume": 440.33926400,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667120000,
+      "openPrice": 1.441773,
+      "highPrice": 1.442872,
+      "lowPrice": 1.441725,
+      "closePrice": 1.441725,
+      "volume": 7105.84513400,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667180000,
+      "openPrice": 1.442616,
+      "highPrice": 1.442616,
+      "lowPrice": 1.441401,
+      "closePrice": 1.441401,
+      "volume": 835.07707617,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667240000,
+      "openPrice": 1.441372,
+      "highPrice": 1.441628,
+      "lowPrice": 1.440579,
+      "closePrice": 1.440579,
+      "volume": 3323.18178200,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667300000,
+      "openPrice": 1.440920,
+      "highPrice": 1.441179,
+      "lowPrice": 1.440613,
+      "closePrice": 1.441179,
+      "volume": 814.94763004,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667360000,
+      "openPrice": 1.441179,
+      "highPrice": 1.442756,
+      "lowPrice": 1.441179,
+      "closePrice": 1.442756,
+      "volume": 535.30314302,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667420000,
+      "openPrice": 1.442178,
+      "highPrice": 1.442887,
+      "lowPrice": 1.442178,
+      "closePrice": 1.442887,
+      "volume": 164.87234665,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667480000,
+      "openPrice": 1.443786,
+      "highPrice": 1.443928,
+      "lowPrice": 1.442909,
+      "closePrice": 1.443894,
+      "volume": 1366.64999999,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667540000,
+      "openPrice": 1.442728,
+      "highPrice": 1.443786,
+      "lowPrice": 1.442727,
+      "closePrice": 1.443786,
+      "volume": 5577.99272993,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667600000,
+      "openPrice": 1.443437,
+      "highPrice": 1.444360,
+      "lowPrice": 1.443437,
+      "closePrice": 1.443995,
+      "volume": 156.84835000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667660000,
+      "openPrice": 1.443381,
+      "highPrice": 1.444999,
+      "lowPrice": 1.443381,
+      "closePrice": 1.444999,
+      "volume": 275.14465677,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667720000,
+      "openPrice": 1.445000,
+      "highPrice": 1.448358,
+      "lowPrice": 1.445000,
+      "closePrice": 1.445522,
+      "volume": 80251.32217023,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667780000,
+      "openPrice": 1.447474,
+      "highPrice": 1.447474,
+      "lowPrice": 1.446319,
+      "closePrice": 1.446319,
+      "volume": 1025.40000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667840000,
+      "openPrice": 1.447556,
+      "highPrice": 1.447602,
+      "lowPrice": 1.447556,
+      "closePrice": 1.447600,
+      "volume": 1623.09875468,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667900000,
+      "openPrice": 1.448202,
+      "highPrice": 1.448202,
+      "lowPrice": 1.447087,
+      "closePrice": 1.447087,
+      "volume": 1956.83157469,
+      "amount": 0
+    },
+    {
+      "endTime": 1622667960000,
+      "openPrice": 1.448019,
+      "highPrice": 1.448019,
+      "lowPrice": 1.446637,
+      "closePrice": 1.447014,
+      "volume": 5051.76059862,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668020000,
+      "openPrice": 1.447329,
+      "highPrice": 1.448782,
+      "lowPrice": 1.447329,
+      "closePrice": 1.448556,
+      "volume": 130.50909796,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668080000,
+      "openPrice": 1.448247,
+      "highPrice": 1.448386,
+      "lowPrice": 1.448203,
+      "closePrice": 1.448386,
+      "volume": 3301.46193790,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668140000,
+      "openPrice": 1.448043,
+      "highPrice": 1.448081,
+      "lowPrice": 1.448043,
+      "closePrice": 1.448081,
+      "volume": 229.70000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668200000,
+      "openPrice": 1.448369,
+      "highPrice": 1.448486,
+      "lowPrice": 1.448369,
+      "closePrice": 1.448486,
+      "volume": 4040.07160721,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668260000,
+      "openPrice": 1.449004,
+      "highPrice": 1.449004,
+      "lowPrice": 1.448066,
+      "closePrice": 1.448474,
+      "volume": 1767.90543645,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668320000,
+      "openPrice": 1.447392,
+      "highPrice": 1.449095,
+      "lowPrice": 1.447392,
+      "closePrice": 1.449095,
+      "volume": 3811.06833285,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668380000,
+      "openPrice": 1.449166,
+      "highPrice": 1.449166,
+      "lowPrice": 1.448174,
+      "closePrice": 1.449127,
+      "volume": 1300.08472239,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668440000,
+      "openPrice": 1.448818,
+      "highPrice": 1.448818,
+      "lowPrice": 1.448445,
+      "closePrice": 1.448445,
+      "volume": 2005.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668500000,
+      "openPrice": 1.448114,
+      "highPrice": 1.448581,
+      "lowPrice": 1.448114,
+      "closePrice": 1.448581,
+      "volume": 4508.67965421,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668560000,
+      "openPrice": 1.448000,
+      "highPrice": 1.448000,
+      "lowPrice": 1.446291,
+      "closePrice": 1.447179,
+      "volume": 4471.22558800,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668620000,
+      "openPrice": 1.448175,
+      "highPrice": 1.448418,
+      "lowPrice": 1.447778,
+      "closePrice": 1.447778,
+      "volume": 496.67426800,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668680000,
+      "openPrice": 1.446732,
+      "highPrice": 1.447586,
+      "lowPrice": 1.446732,
+      "closePrice": 1.447586,
+      "volume": 552.90431000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668740000,
+      "openPrice": 1.448000,
+      "highPrice": 1.448000,
+      "lowPrice": 1.448000,
+      "closePrice": 1.448000,
+      "volume": 88.29921524,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668800000,
+      "openPrice": 1.448000,
+      "highPrice": 1.448000,
+      "lowPrice": 1.446153,
+      "closePrice": 1.446153,
+      "volume": 2338.86685054,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668860000,
+      "openPrice": 1.445766,
+      "highPrice": 1.448383,
+      "lowPrice": 1.445766,
+      "closePrice": 1.448383,
+      "volume": 8800.90867872,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668920000,
+      "openPrice": 1.448767,
+      "highPrice": 1.448767,
+      "lowPrice": 1.445717,
+      "closePrice": 1.445717,
+      "volume": 1274.06403000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622668980000,
+      "openPrice": 1.445837,
+      "highPrice": 1.445837,
+      "lowPrice": 1.445837,
+      "closePrice": 1.445837,
+      "volume": 54.36217732,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669040000,
+      "openPrice": 1.445837,
+      "highPrice": 1.445837,
+      "lowPrice": 1.445837,
+      "closePrice": 1.445837,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669100000,
+      "openPrice": 1.446426,
+      "highPrice": 1.446426,
+      "lowPrice": 1.446426,
+      "closePrice": 1.446426,
+      "volume": 1742.57088754,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669160000,
+      "openPrice": 1.446727,
+      "highPrice": 1.446727,
+      "lowPrice": 1.446727,
+      "closePrice": 1.446727,
+      "volume": 530.39588800,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669220000,
+      "openPrice": 1.446727,
+      "highPrice": 1.446727,
+      "lowPrice": 1.446727,
+      "closePrice": 1.446727,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669280000,
+      "openPrice": 1.446026,
+      "highPrice": 1.446026,
+      "lowPrice": 1.444147,
+      "closePrice": 1.444147,
+      "volume": 950.07856599,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669340000,
+      "openPrice": 1.444921,
+      "highPrice": 1.444921,
+      "lowPrice": 1.444921,
+      "closePrice": 1.444921,
+      "volume": 3520.63182000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669400000,
+      "openPrice": 1.444921,
+      "highPrice": 1.444921,
+      "lowPrice": 1.443833,
+      "closePrice": 1.444579,
+      "volume": 1785.67468432,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669460000,
+      "openPrice": 1.444086,
+      "highPrice": 1.444512,
+      "lowPrice": 1.444086,
+      "closePrice": 1.444512,
+      "volume": 160.51852299,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669520000,
+      "openPrice": 1.445366,
+      "highPrice": 1.445809,
+      "lowPrice": 1.445366,
+      "closePrice": 1.445809,
+      "volume": 828.04825800,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669580000,
+      "openPrice": 1.445233,
+      "highPrice": 1.445809,
+      "lowPrice": 1.445233,
+      "closePrice": 1.445809,
+      "volume": 822.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669640000,
+      "openPrice": 1.445779,
+      "highPrice": 1.446465,
+      "lowPrice": 1.445256,
+      "closePrice": 1.446465,
+      "volume": 5033.02942399,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669700000,
+      "openPrice": 1.445844,
+      "highPrice": 1.446820,
+      "lowPrice": 1.445844,
+      "closePrice": 1.446820,
+      "volume": 86.91042031,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669760000,
+      "openPrice": 1.445800,
+      "highPrice": 1.445868,
+      "lowPrice": 1.444095,
+      "closePrice": 1.444095,
+      "volume": 2052.98304735,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669820000,
+      "openPrice": 1.443667,
+      "highPrice": 1.443667,
+      "lowPrice": 1.442000,
+      "closePrice": 1.442000,
+      "volume": 258.94419766,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669880000,
+      "openPrice": 1.443718,
+      "highPrice": 1.443718,
+      "lowPrice": 1.442718,
+      "closePrice": 1.443471,
+      "volume": 197.83438700,
+      "amount": 0
+    },
+    {
+      "endTime": 1622669940000,
+      "openPrice": 1.443610,
+      "highPrice": 1.443899,
+      "lowPrice": 1.443260,
+      "closePrice": 1.443361,
+      "volume": 173.13117700,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670000000,
+      "openPrice": 1.443977,
+      "highPrice": 1.444920,
+      "lowPrice": 1.443977,
+      "closePrice": 1.444920,
+      "volume": 41450.55113700,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670060000,
+      "openPrice": 1.444405,
+      "highPrice": 1.444502,
+      "lowPrice": 1.444405,
+      "closePrice": 1.444502,
+      "volume": 1422.34533419,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670120000,
+      "openPrice": 1.444850,
+      "highPrice": 1.444850,
+      "lowPrice": 1.444850,
+      "closePrice": 1.444850,
+      "volume": 75.98692700,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670180000,
+      "openPrice": 1.445736,
+      "highPrice": 1.446458,
+      "lowPrice": 1.445672,
+      "closePrice": 1.446458,
+      "volume": 1411.22516318,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670240000,
+      "openPrice": 1.445667,
+      "highPrice": 1.447285,
+      "lowPrice": 1.445667,
+      "closePrice": 1.446284,
+      "volume": 659.05681140,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670300000,
+      "openPrice": 1.446692,
+      "highPrice": 1.446692,
+      "lowPrice": 1.446692,
+      "closePrice": 1.446692,
+      "volume": 9.37939300,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670360000,
+      "openPrice": 1.448900,
+      "highPrice": 1.448985,
+      "lowPrice": 1.448897,
+      "closePrice": 1.448985,
+      "volume": 2570.74013536,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670420000,
+      "openPrice": 1.448375,
+      "highPrice": 1.448700,
+      "lowPrice": 1.448375,
+      "closePrice": 1.448700,
+      "volume": 202.22524100,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670480000,
+      "openPrice": 1.448257,
+      "highPrice": 1.449375,
+      "lowPrice": 1.448257,
+      "closePrice": 1.448900,
+      "volume": 241.76634800,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670540000,
+      "openPrice": 1.449299,
+      "highPrice": 1.449300,
+      "lowPrice": 1.449299,
+      "closePrice": 1.449299,
+      "volume": 252.40659248,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670600000,
+      "openPrice": 1.449300,
+      "highPrice": 1.449300,
+      "lowPrice": 1.449100,
+      "closePrice": 1.449100,
+      "volume": 2558.84148094,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670660000,
+      "openPrice": 1.449099,
+      "highPrice": 1.450000,
+      "lowPrice": 1.449099,
+      "closePrice": 1.450000,
+      "volume": 667.40861068,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670720000,
+      "openPrice": 1.450046,
+      "highPrice": 1.450046,
+      "lowPrice": 1.450046,
+      "closePrice": 1.450046,
+      "volume": 1000.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670780000,
+      "openPrice": 1.449601,
+      "highPrice": 1.449984,
+      "lowPrice": 1.448761,
+      "closePrice": 1.448761,
+      "volume": 1232.52806960,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670840000,
+      "openPrice": 1.449157,
+      "highPrice": 1.449200,
+      "lowPrice": 1.449030,
+      "closePrice": 1.449030,
+      "volume": 542.99317140,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670900000,
+      "openPrice": 1.449243,
+      "highPrice": 1.449243,
+      "lowPrice": 1.448158,
+      "closePrice": 1.448158,
+      "volume": 2509.99999999,
+      "amount": 0
+    },
+    {
+      "endTime": 1622670960000,
+      "openPrice": 1.450046,
+      "highPrice": 1.450046,
+      "lowPrice": 1.450046,
+      "closePrice": 1.450046,
+      "volume": 3172.50000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671020000,
+      "openPrice": 1.448493,
+      "highPrice": 1.448493,
+      "lowPrice": 1.448493,
+      "closePrice": 1.448493,
+      "volume": 1400.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671080000,
+      "openPrice": 1.449059,
+      "highPrice": 1.449059,
+      "lowPrice": 1.448000,
+      "closePrice": 1.448000,
+      "volume": 537.80373400,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671140000,
+      "openPrice": 1.448001,
+      "highPrice": 1.448001,
+      "lowPrice": 1.448001,
+      "closePrice": 1.448001,
+      "volume": 114.58785437,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671200000,
+      "openPrice": 1.448001,
+      "highPrice": 1.448116,
+      "lowPrice": 1.447181,
+      "closePrice": 1.447181,
+      "volume": 33097.62396900,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671260000,
+      "openPrice": 1.448010,
+      "highPrice": 1.448010,
+      "lowPrice": 1.445724,
+      "closePrice": 1.446800,
+      "volume": 10722.76915011,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671320000,
+      "openPrice": 1.447880,
+      "highPrice": 1.448849,
+      "lowPrice": 1.447506,
+      "closePrice": 1.448849,
+      "volume": 13518.41070201,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671380000,
+      "openPrice": 1.448496,
+      "highPrice": 1.449547,
+      "lowPrice": 1.448266,
+      "closePrice": 1.449450,
+      "volume": 3948.53265500,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671440000,
+      "openPrice": 1.449450,
+      "highPrice": 1.449450,
+      "lowPrice": 1.449450,
+      "closePrice": 1.449450,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671500000,
+      "openPrice": 1.449699,
+      "highPrice": 1.450000,
+      "lowPrice": 1.448965,
+      "closePrice": 1.448965,
+      "volume": 2267.81260720,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671560000,
+      "openPrice": 1.448361,
+      "highPrice": 1.448361,
+      "lowPrice": 1.447667,
+      "closePrice": 1.447667,
+      "volume": 123.94259500,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671620000,
+      "openPrice": 1.449410,
+      "highPrice": 1.450654,
+      "lowPrice": 1.449410,
+      "closePrice": 1.450654,
+      "volume": 12610.57584118,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671680000,
+      "openPrice": 1.450842,
+      "highPrice": 1.450842,
+      "lowPrice": 1.449679,
+      "closePrice": 1.450251,
+      "volume": 4416.48761994,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671740000,
+      "openPrice": 1.450259,
+      "highPrice": 1.450300,
+      "lowPrice": 1.448918,
+      "closePrice": 1.449859,
+      "volume": 7484.66377987,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671800000,
+      "openPrice": 1.448918,
+      "highPrice": 1.448918,
+      "lowPrice": 1.448918,
+      "closePrice": 1.448918,
+      "volume": 30.01957563,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671860000,
+      "openPrice": 1.449200,
+      "highPrice": 1.449200,
+      "lowPrice": 1.449200,
+      "closePrice": 1.449200,
+      "volume": 134.00145665,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671920000,
+      "openPrice": 1.449200,
+      "highPrice": 1.449200,
+      "lowPrice": 1.449200,
+      "closePrice": 1.449200,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622671980000,
+      "openPrice": 1.448918,
+      "highPrice": 1.449169,
+      "lowPrice": 1.448918,
+      "closePrice": 1.449169,
+      "volume": 219.71092348,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672040000,
+      "openPrice": 1.448918,
+      "highPrice": 1.448918,
+      "lowPrice": 1.448882,
+      "closePrice": 1.448882,
+      "volume": 3056.68729809,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672100000,
+      "openPrice": 1.448882,
+      "highPrice": 1.448882,
+      "lowPrice": 1.446000,
+      "closePrice": 1.446000,
+      "volume": 33972.37056951,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672160000,
+      "openPrice": 1.445000,
+      "highPrice": 1.445000,
+      "lowPrice": 1.445000,
+      "closePrice": 1.445000,
+      "volume": 15237.66003132,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672220000,
+      "openPrice": 1.444024,
+      "highPrice": 1.444897,
+      "lowPrice": 1.443974,
+      "closePrice": 1.443974,
+      "volume": 1063.75436310,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672280000,
+      "openPrice": 1.444208,
+      "highPrice": 1.445338,
+      "lowPrice": 1.444208,
+      "closePrice": 1.445338,
+      "volume": 749.62283198,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672340000,
+      "openPrice": 1.445757,
+      "highPrice": 1.445757,
+      "lowPrice": 1.445403,
+      "closePrice": 1.445403,
+      "volume": 588.82430940,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672400000,
+      "openPrice": 1.446120,
+      "highPrice": 1.446195,
+      "lowPrice": 1.445563,
+      "closePrice": 1.445563,
+      "volume": 712.26260601,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672460000,
+      "openPrice": 1.445006,
+      "highPrice": 1.445006,
+      "lowPrice": 1.445000,
+      "closePrice": 1.445000,
+      "volume": 2485.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672520000,
+      "openPrice": 1.446671,
+      "highPrice": 1.446671,
+      "lowPrice": 1.445598,
+      "closePrice": 1.445598,
+      "volume": 335.04209471,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672580000,
+      "openPrice": 1.446681,
+      "highPrice": 1.446681,
+      "lowPrice": 1.443000,
+      "closePrice": 1.443398,
+      "volume": 10958.14457486,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672640000,
+      "openPrice": 1.443096,
+      "highPrice": 1.443096,
+      "lowPrice": 1.441421,
+      "closePrice": 1.441421,
+      "volume": 28616.12441350,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672700000,
+      "openPrice": 1.443959,
+      "highPrice": 1.443959,
+      "lowPrice": 1.443959,
+      "closePrice": 1.443959,
+      "volume": 3.56755200,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672760000,
+      "openPrice": 1.441672,
+      "highPrice": 1.441672,
+      "lowPrice": 1.440005,
+      "closePrice": 1.441220,
+      "volume": 6517.94885100,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672820000,
+      "openPrice": 1.441220,
+      "highPrice": 1.441220,
+      "lowPrice": 1.440419,
+      "closePrice": 1.440419,
+      "volume": 320.23939470,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672880000,
+      "openPrice": 1.440000,
+      "highPrice": 1.440000,
+      "lowPrice": 1.438109,
+      "closePrice": 1.438109,
+      "volume": 11960.33243754,
+      "amount": 0
+    },
+    {
+      "endTime": 1622672940000,
+      "openPrice": 1.438000,
+      "highPrice": 1.438000,
+      "lowPrice": 1.435926,
+      "closePrice": 1.435926,
+      "volume": 1972.08053745,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673000000,
+      "openPrice": 1.435926,
+      "highPrice": 1.436731,
+      "lowPrice": 1.435895,
+      "closePrice": 1.436731,
+      "volume": 575.79133142,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673060000,
+      "openPrice": 1.435646,
+      "highPrice": 1.439074,
+      "lowPrice": 1.435498,
+      "closePrice": 1.437063,
+      "volume": 31929.49316479,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673120000,
+      "openPrice": 1.439183,
+      "highPrice": 1.439183,
+      "lowPrice": 1.438503,
+      "closePrice": 1.438503,
+      "volume": 406.17331664,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673180000,
+      "openPrice": 1.438827,
+      "highPrice": 1.439765,
+      "lowPrice": 1.438827,
+      "closePrice": 1.439765,
+      "volume": 554.02803612,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673240000,
+      "openPrice": 1.439765,
+      "highPrice": 1.439765,
+      "lowPrice": 1.439765,
+      "closePrice": 1.439765,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673300000,
+      "openPrice": 1.438894,
+      "highPrice": 1.439151,
+      "lowPrice": 1.438894,
+      "closePrice": 1.439151,
+      "volume": 224.00805490,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673360000,
+      "openPrice": 1.435792,
+      "highPrice": 1.435792,
+      "lowPrice": 1.435055,
+      "closePrice": 1.435055,
+      "volume": 4032.84529600,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673420000,
+      "openPrice": 1.435033,
+      "highPrice": 1.436945,
+      "lowPrice": 1.435000,
+      "closePrice": 1.435978,
+      "volume": 2534.28253100,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673480000,
+      "openPrice": 1.435000,
+      "highPrice": 1.435000,
+      "lowPrice": 1.433000,
+      "closePrice": 1.433000,
+      "volume": 57929.74845333,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673540000,
+      "openPrice": 1.432991,
+      "highPrice": 1.432991,
+      "lowPrice": 1.432485,
+      "closePrice": 1.432485,
+      "volume": 4111.22738275,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673600000,
+      "openPrice": 1.432153,
+      "highPrice": 1.432153,
+      "lowPrice": 1.425000,
+      "closePrice": 1.425073,
+      "volume": 183692.90342611,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673660000,
+      "openPrice": 1.425000,
+      "highPrice": 1.425000,
+      "lowPrice": 1.415000,
+      "closePrice": 1.415000,
+      "volume": 195446.80160678,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673720000,
+      "openPrice": 1.417285,
+      "highPrice": 1.422466,
+      "lowPrice": 1.416219,
+      "closePrice": 1.422466,
+      "volume": 29344.18322184,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673780000,
+      "openPrice": 1.421709,
+      "highPrice": 1.422164,
+      "lowPrice": 1.416887,
+      "closePrice": 1.416887,
+      "volume": 5140.12934811,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673840000,
+      "openPrice": 1.419151,
+      "highPrice": 1.420365,
+      "lowPrice": 1.418489,
+      "closePrice": 1.419944,
+      "volume": 1900.91269245,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673900000,
+      "openPrice": 1.422918,
+      "highPrice": 1.422918,
+      "lowPrice": 1.420713,
+      "closePrice": 1.421979,
+      "volume": 5070.08960028,
+      "amount": 0
+    },
+    {
+      "endTime": 1622673960000,
+      "openPrice": 1.422263,
+      "highPrice": 1.424100,
+      "lowPrice": 1.419944,
+      "closePrice": 1.419944,
+      "volume": 14713.04613989,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674020000,
+      "openPrice": 1.419799,
+      "highPrice": 1.422180,
+      "lowPrice": 1.419799,
+      "closePrice": 1.422180,
+      "volume": 962.09118300,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674080000,
+      "openPrice": 1.423376,
+      "highPrice": 1.423835,
+      "lowPrice": 1.423302,
+      "closePrice": 1.423835,
+      "volume": 1142.72282692,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674140000,
+      "openPrice": 1.424000,
+      "highPrice": 1.426027,
+      "lowPrice": 1.424000,
+      "closePrice": 1.424250,
+      "volume": 1978.41240000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674200000,
+      "openPrice": 1.423739,
+      "highPrice": 1.423839,
+      "lowPrice": 1.422354,
+      "closePrice": 1.422354,
+      "volume": 21451.83894432,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674260000,
+      "openPrice": 1.422580,
+      "highPrice": 1.422593,
+      "lowPrice": 1.419273,
+      "closePrice": 1.420000,
+      "volume": 6637.99178309,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674320000,
+      "openPrice": 1.420000,
+      "highPrice": 1.424000,
+      "lowPrice": 1.420000,
+      "closePrice": 1.423970,
+      "volume": 11692.94745636,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674380000,
+      "openPrice": 1.424000,
+      "highPrice": 1.425195,
+      "lowPrice": 1.422757,
+      "closePrice": 1.422820,
+      "volume": 6316.27822338,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674440000,
+      "openPrice": 1.424087,
+      "highPrice": 1.424329,
+      "lowPrice": 1.422989,
+      "closePrice": 1.422989,
+      "volume": 5315.90194703,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674500000,
+      "openPrice": 1.423561,
+      "highPrice": 1.423561,
+      "lowPrice": 1.423561,
+      "closePrice": 1.423561,
+      "volume": 200.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674560000,
+      "openPrice": 1.424863,
+      "highPrice": 1.425614,
+      "lowPrice": 1.424777,
+      "closePrice": 1.425278,
+      "volume": 3382.53209517,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674620000,
+      "openPrice": 1.426267,
+      "highPrice": 1.426579,
+      "lowPrice": 1.425854,
+      "closePrice": 1.426330,
+      "volume": 4505.57643559,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674680000,
+      "openPrice": 1.427000,
+      "highPrice": 1.428969,
+      "lowPrice": 1.427000,
+      "closePrice": 1.428969,
+      "volume": 1100.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674740000,
+      "openPrice": 1.429697,
+      "highPrice": 1.429697,
+      "lowPrice": 1.427071,
+      "closePrice": 1.427548,
+      "volume": 1494.91617179,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674800000,
+      "openPrice": 1.428097,
+      "highPrice": 1.428097,
+      "lowPrice": 1.427420,
+      "closePrice": 1.427420,
+      "volume": 132.20000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674860000,
+      "openPrice": 1.427786,
+      "highPrice": 1.427786,
+      "lowPrice": 1.424835,
+      "closePrice": 1.424835,
+      "volume": 3318.81463470,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674920000,
+      "openPrice": 1.425274,
+      "highPrice": 1.425536,
+      "lowPrice": 1.425274,
+      "closePrice": 1.425536,
+      "volume": 207.78618164,
+      "amount": 0
+    },
+    {
+      "endTime": 1622674980000,
+      "openPrice": 1.425536,
+      "highPrice": 1.425536,
+      "lowPrice": 1.423561,
+      "closePrice": 1.423561,
+      "volume": 2033.24516956,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675040000,
+      "openPrice": 1.424027,
+      "highPrice": 1.424027,
+      "lowPrice": 1.424027,
+      "closePrice": 1.424027,
+      "volume": 400.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675100000,
+      "openPrice": 1.424027,
+      "highPrice": 1.424027,
+      "lowPrice": 1.424027,
+      "closePrice": 1.424027,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675160000,
+      "openPrice": 1.424027,
+      "highPrice": 1.424027,
+      "lowPrice": 1.424027,
+      "closePrice": 1.424027,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675220000,
+      "openPrice": 1.427663,
+      "highPrice": 1.430160,
+      "lowPrice": 1.427663,
+      "closePrice": 1.430132,
+      "volume": 2142.06843280,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675280000,
+      "openPrice": 1.429591,
+      "highPrice": 1.429591,
+      "lowPrice": 1.427801,
+      "closePrice": 1.427801,
+      "volume": 3083.36104894,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675340000,
+      "openPrice": 1.429951,
+      "highPrice": 1.429951,
+      "lowPrice": 1.429951,
+      "closePrice": 1.429951,
+      "volume": 25.06441696,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675400000,
+      "openPrice": 1.429973,
+      "highPrice": 1.430160,
+      "lowPrice": 1.429973,
+      "closePrice": 1.430160,
+      "volume": 84.60916121,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675460000,
+      "openPrice": 1.430160,
+      "highPrice": 1.431995,
+      "lowPrice": 1.429398,
+      "closePrice": 1.430857,
+      "volume": 1738.35602700,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675520000,
+      "openPrice": 1.432275,
+      "highPrice": 1.432275,
+      "lowPrice": 1.432271,
+      "closePrice": 1.432271,
+      "volume": 68.99621093,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675580000,
+      "openPrice": 1.432275,
+      "highPrice": 1.435410,
+      "lowPrice": 1.432275,
+      "closePrice": 1.435410,
+      "volume": 254.41411886,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675640000,
+      "openPrice": 1.433001,
+      "highPrice": 1.433592,
+      "lowPrice": 1.433001,
+      "closePrice": 1.433592,
+      "volume": 1005.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675700000,
+      "openPrice": 1.434465,
+      "highPrice": 1.435771,
+      "lowPrice": 1.434465,
+      "closePrice": 1.435771,
+      "volume": 67.45094527,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675760000,
+      "openPrice": 1.435022,
+      "highPrice": 1.436537,
+      "lowPrice": 1.435022,
+      "closePrice": 1.436537,
+      "volume": 4348.18941500,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675820000,
+      "openPrice": 1.434398,
+      "highPrice": 1.437345,
+      "lowPrice": 1.434398,
+      "closePrice": 1.436011,
+      "volume": 452.74894800,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675880000,
+      "openPrice": 1.436442,
+      "highPrice": 1.436442,
+      "lowPrice": 1.435148,
+      "closePrice": 1.435148,
+      "volume": 2105.69806598,
+      "amount": 0
+    },
+    {
+      "endTime": 1622675940000,
+      "openPrice": 1.435703,
+      "highPrice": 1.436760,
+      "lowPrice": 1.435317,
+      "closePrice": 1.436760,
+      "volume": 426.26283787,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676000000,
+      "openPrice": 1.435817,
+      "highPrice": 1.435817,
+      "lowPrice": 1.435817,
+      "closePrice": 1.435817,
+      "volume": 33.40642800,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676060000,
+      "openPrice": 1.437342,
+      "highPrice": 1.438857,
+      "lowPrice": 1.436835,
+      "closePrice": 1.437519,
+      "volume": 101273.07664378,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676120000,
+      "openPrice": 1.438542,
+      "highPrice": 1.439514,
+      "lowPrice": 1.437778,
+      "closePrice": 1.439514,
+      "volume": 1143.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676180000,
+      "openPrice": 1.439513,
+      "highPrice": 1.439637,
+      "lowPrice": 1.439513,
+      "closePrice": 1.439622,
+      "volume": 248.87082674,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676240000,
+      "openPrice": 1.439637,
+      "highPrice": 1.440391,
+      "lowPrice": 1.439637,
+      "closePrice": 1.440391,
+      "volume": 507.63648629,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676300000,
+      "openPrice": 1.440391,
+      "highPrice": 1.440391,
+      "lowPrice": 1.440391,
+      "closePrice": 1.440391,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676360000,
+      "openPrice": 1.440999,
+      "highPrice": 1.441392,
+      "lowPrice": 1.440999,
+      "closePrice": 1.441392,
+      "volume": 242.23677210,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676420000,
+      "openPrice": 1.442534,
+      "highPrice": 1.442879,
+      "lowPrice": 1.442534,
+      "closePrice": 1.442534,
+      "volume": 197.33519427,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676480000,
+      "openPrice": 1.442934,
+      "highPrice": 1.445144,
+      "lowPrice": 1.442934,
+      "closePrice": 1.445144,
+      "volume": 1515.72662130,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676540000,
+      "openPrice": 1.445201,
+      "highPrice": 1.445448,
+      "lowPrice": 1.445201,
+      "closePrice": 1.445448,
+      "volume": 213.33309600,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676600000,
+      "openPrice": 1.445713,
+      "highPrice": 1.447388,
+      "lowPrice": 1.445713,
+      "closePrice": 1.447388,
+      "volume": 1188.80662769,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676660000,
+      "openPrice": 1.447388,
+      "highPrice": 1.447388,
+      "lowPrice": 1.447388,
+      "closePrice": 1.447388,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676720000,
+      "openPrice": 1.446690,
+      "highPrice": 1.446720,
+      "lowPrice": 1.446690,
+      "closePrice": 1.446720,
+      "volume": 3366.51462100,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676780000,
+      "openPrice": 1.445261,
+      "highPrice": 1.445261,
+      "lowPrice": 1.445261,
+      "closePrice": 1.445261,
+      "volume": 114.24187850,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676840000,
+      "openPrice": 1.442167,
+      "highPrice": 1.442167,
+      "lowPrice": 1.439990,
+      "closePrice": 1.442114,
+      "volume": 11303.51829188,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676900000,
+      "openPrice": 1.440601,
+      "highPrice": 1.440601,
+      "lowPrice": 1.439603,
+      "closePrice": 1.440417,
+      "volume": 30268.73995523,
+      "amount": 0
+    },
+    {
+      "endTime": 1622676960000,
+      "openPrice": 1.438673,
+      "highPrice": 1.440783,
+      "lowPrice": 1.438673,
+      "closePrice": 1.440783,
+      "volume": 4843.80233867,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677020000,
+      "openPrice": 1.441719,
+      "highPrice": 1.441719,
+      "lowPrice": 1.439710,
+      "closePrice": 1.439710,
+      "volume": 472.51682433,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677080000,
+      "openPrice": 1.439710,
+      "highPrice": 1.439710,
+      "lowPrice": 1.439710,
+      "closePrice": 1.439710,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677140000,
+      "openPrice": 1.439710,
+      "highPrice": 1.441536,
+      "lowPrice": 1.439710,
+      "closePrice": 1.440002,
+      "volume": 8100.60321200,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677200000,
+      "openPrice": 1.440033,
+      "highPrice": 1.440033,
+      "lowPrice": 1.440033,
+      "closePrice": 1.440033,
+      "volume": 164.82289118,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677260000,
+      "openPrice": 1.440033,
+      "highPrice": 1.440033,
+      "lowPrice": 1.440033,
+      "closePrice": 1.440033,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677320000,
+      "openPrice": 1.440845,
+      "highPrice": 1.441373,
+      "lowPrice": 1.440002,
+      "closePrice": 1.440002,
+      "volume": 5396.17753300,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677380000,
+      "openPrice": 1.440002,
+      "highPrice": 1.440002,
+      "lowPrice": 1.440002,
+      "closePrice": 1.440002,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677440000,
+      "openPrice": 1.440002,
+      "highPrice": 1.440002,
+      "lowPrice": 1.440002,
+      "closePrice": 1.440002,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677500000,
+      "openPrice": 1.442000,
+      "highPrice": 1.443000,
+      "lowPrice": 1.442000,
+      "closePrice": 1.443000,
+      "volume": 24.15600000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677560000,
+      "openPrice": 1.443000,
+      "highPrice": 1.443000,
+      "lowPrice": 1.443000,
+      "closePrice": 1.443000,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677620000,
+      "openPrice": 1.443000,
+      "highPrice": 1.443000,
+      "lowPrice": 1.443000,
+      "closePrice": 1.443000,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677680000,
+      "openPrice": 1.443000,
+      "highPrice": 1.443000,
+      "lowPrice": 1.443000,
+      "closePrice": 1.443000,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677740000,
+      "openPrice": 1.441724,
+      "highPrice": 1.441724,
+      "lowPrice": 1.440205,
+      "closePrice": 1.440254,
+      "volume": 8742.97055797,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677800000,
+      "openPrice": 1.439484,
+      "highPrice": 1.442076,
+      "lowPrice": 1.439484,
+      "closePrice": 1.442076,
+      "volume": 12146.07816555,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677860000,
+      "openPrice": 1.441053,
+      "highPrice": 1.441125,
+      "lowPrice": 1.441053,
+      "closePrice": 1.441125,
+      "volume": 3000.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677920000,
+      "openPrice": 1.443256,
+      "highPrice": 1.443256,
+      "lowPrice": 1.442073,
+      "closePrice": 1.442073,
+      "volume": 1391.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622677980000,
+      "openPrice": 1.442938,
+      "highPrice": 1.442938,
+      "lowPrice": 1.442938,
+      "closePrice": 1.442938,
+      "volume": 5.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678040000,
+      "openPrice": 1.442938,
+      "highPrice": 1.442938,
+      "lowPrice": 1.442938,
+      "closePrice": 1.442938,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678100000,
+      "openPrice": 1.441259,
+      "highPrice": 1.441259,
+      "lowPrice": 1.439856,
+      "closePrice": 1.439856,
+      "volume": 6300.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678160000,
+      "openPrice": 1.437988,
+      "highPrice": 1.437988,
+      "lowPrice": 1.436678,
+      "closePrice": 1.436678,
+      "volume": 6689.36262000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678220000,
+      "openPrice": 1.436778,
+      "highPrice": 1.436778,
+      "lowPrice": 1.436034,
+      "closePrice": 1.436034,
+      "volume": 9179.56583507,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678280000,
+      "openPrice": 1.436672,
+      "highPrice": 1.436677,
+      "lowPrice": 1.436672,
+      "closePrice": 1.436677,
+      "volume": 57.07452635,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678340000,
+      "openPrice": 1.436677,
+      "highPrice": 1.436677,
+      "lowPrice": 1.436677,
+      "closePrice": 1.436677,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678400000,
+      "openPrice": 1.436678,
+      "highPrice": 1.436678,
+      "lowPrice": 1.436678,
+      "closePrice": 1.436678,
+      "volume": 6.17125900,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678460000,
+      "openPrice": 1.436678,
+      "highPrice": 1.436678,
+      "lowPrice": 1.431224,
+      "closePrice": 1.432478,
+      "volume": 2591.00454627,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678520000,
+      "openPrice": 1.430802,
+      "highPrice": 1.430802,
+      "lowPrice": 1.427857,
+      "closePrice": 1.427857,
+      "volume": 23271.04740171,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678580000,
+      "openPrice": 1.432000,
+      "highPrice": 1.434253,
+      "lowPrice": 1.432000,
+      "closePrice": 1.434253,
+      "volume": 7029.65383734,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678640000,
+      "openPrice": 1.434254,
+      "highPrice": 1.437781,
+      "lowPrice": 1.434254,
+      "closePrice": 1.437781,
+      "volume": 4005.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678700000,
+      "openPrice": 1.439765,
+      "highPrice": 1.444696,
+      "lowPrice": 1.439765,
+      "closePrice": 1.443363,
+      "volume": 24076.31993139,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678760000,
+      "openPrice": 1.441968,
+      "highPrice": 1.442967,
+      "lowPrice": 1.441031,
+      "closePrice": 1.442967,
+      "volume": 4368.79788405,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678820000,
+      "openPrice": 1.442967,
+      "highPrice": 1.442967,
+      "lowPrice": 1.442967,
+      "closePrice": 1.442967,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678880000,
+      "openPrice": 1.442344,
+      "highPrice": 1.442344,
+      "lowPrice": 1.440129,
+      "closePrice": 1.440129,
+      "volume": 777.93047000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622678940000,
+      "openPrice": 1.436508,
+      "highPrice": 1.436508,
+      "lowPrice": 1.434995,
+      "closePrice": 1.434995,
+      "volume": 275.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679000000,
+      "openPrice": 1.434468,
+      "highPrice": 1.434468,
+      "lowPrice": 1.430252,
+      "closePrice": 1.430252,
+      "volume": 4192.34765948,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679060000,
+      "openPrice": 1.431765,
+      "highPrice": 1.432111,
+      "lowPrice": 1.431574,
+      "closePrice": 1.431574,
+      "volume": 22.69013265,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679120000,
+      "openPrice": 1.428455,
+      "highPrice": 1.428458,
+      "lowPrice": 1.428455,
+      "closePrice": 1.428458,
+      "volume": 538.61591428,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679180000,
+      "openPrice": 1.429999,
+      "highPrice": 1.432243,
+      "lowPrice": 1.429999,
+      "closePrice": 1.431817,
+      "volume": 34075.43986187,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679240000,
+      "openPrice": 1.430877,
+      "highPrice": 1.430877,
+      "lowPrice": 1.430839,
+      "closePrice": 1.430839,
+      "volume": 137.68978700,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679300000,
+      "openPrice": 1.430359,
+      "highPrice": 1.430446,
+      "lowPrice": 1.428736,
+      "closePrice": 1.429041,
+      "volume": 382.72662888,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679360000,
+      "openPrice": 1.427828,
+      "highPrice": 1.427828,
+      "lowPrice": 1.424239,
+      "closePrice": 1.424239,
+      "volume": 5597.89900138,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679420000,
+      "openPrice": 1.426081,
+      "highPrice": 1.426081,
+      "lowPrice": 1.424000,
+      "closePrice": 1.424000,
+      "volume": 813.51837214,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679480000,
+      "openPrice": 1.423532,
+      "highPrice": 1.424397,
+      "lowPrice": 1.421351,
+      "closePrice": 1.424397,
+      "volume": 2251.77590410,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679540000,
+      "openPrice": 1.423514,
+      "highPrice": 1.423514,
+      "lowPrice": 1.423514,
+      "closePrice": 1.423514,
+      "volume": 2000.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679600000,
+      "openPrice": 1.423999,
+      "highPrice": 1.424000,
+      "lowPrice": 1.423999,
+      "closePrice": 1.424000,
+      "volume": 1512.07799998,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679660000,
+      "openPrice": 1.425541,
+      "highPrice": 1.426292,
+      "lowPrice": 1.425541,
+      "closePrice": 1.425999,
+      "volume": 5583.05678189,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679720000,
+      "openPrice": 1.426000,
+      "highPrice": 1.427000,
+      "lowPrice": 1.426000,
+      "closePrice": 1.427000,
+      "volume": 24.15600000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679780000,
+      "openPrice": 1.427468,
+      "highPrice": 1.427468,
+      "lowPrice": 1.427468,
+      "closePrice": 1.427468,
+      "volume": 17.71905000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679840000,
+      "openPrice": 1.428000,
+      "highPrice": 1.429532,
+      "lowPrice": 1.428000,
+      "closePrice": 1.429532,
+      "volume": 82.04892000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679900000,
+      "openPrice": 1.430939,
+      "highPrice": 1.430939,
+      "lowPrice": 1.428632,
+      "closePrice": 1.428632,
+      "volume": 7521.19620884,
+      "amount": 0
+    },
+    {
+      "endTime": 1622679960000,
+      "openPrice": 1.428632,
+      "highPrice": 1.428632,
+      "lowPrice": 1.428632,
+      "closePrice": 1.428632,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680020000,
+      "openPrice": 1.432250,
+      "highPrice": 1.433537,
+      "lowPrice": 1.432250,
+      "closePrice": 1.433537,
+      "volume": 205.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680080000,
+      "openPrice": 1.434263,
+      "highPrice": 1.434263,
+      "lowPrice": 1.434263,
+      "closePrice": 1.434263,
+      "volume": 139.44443940,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680140000,
+      "openPrice": 1.431498,
+      "highPrice": 1.432372,
+      "lowPrice": 1.431498,
+      "closePrice": 1.432238,
+      "volume": 10296.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680200000,
+      "openPrice": 1.432238,
+      "highPrice": 1.432238,
+      "lowPrice": 1.432238,
+      "closePrice": 1.432238,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680260000,
+      "openPrice": 1.430646,
+      "highPrice": 1.430646,
+      "lowPrice": 1.430646,
+      "closePrice": 1.430646,
+      "volume": 296.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680320000,
+      "openPrice": 1.430646,
+      "highPrice": 1.430646,
+      "lowPrice": 1.430646,
+      "closePrice": 1.430646,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680380000,
+      "openPrice": 1.427110,
+      "highPrice": 1.427110,
+      "lowPrice": 1.427000,
+      "closePrice": 1.427000,
+      "volume": 461.42350210,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680440000,
+      "openPrice": 1.427000,
+      "highPrice": 1.427000,
+      "lowPrice": 1.427000,
+      "closePrice": 1.427000,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680500000,
+      "openPrice": 1.426443,
+      "highPrice": 1.426443,
+      "lowPrice": 1.425616,
+      "closePrice": 1.425616,
+      "volume": 33.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680560000,
+      "openPrice": 1.425603,
+      "highPrice": 1.425603,
+      "lowPrice": 1.424397,
+      "closePrice": 1.424960,
+      "volume": 875.27275955,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680620000,
+      "openPrice": 1.422730,
+      "highPrice": 1.422730,
+      "lowPrice": 1.422730,
+      "closePrice": 1.422730,
+      "volume": 130.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680680000,
+      "openPrice": 1.425000,
+      "highPrice": 1.426051,
+      "lowPrice": 1.425000,
+      "closePrice": 1.425307,
+      "volume": 408.05278400,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680740000,
+      "openPrice": 1.425291,
+      "highPrice": 1.425291,
+      "lowPrice": 1.425291,
+      "closePrice": 1.425291,
+      "volume": 24.31456825,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680800000,
+      "openPrice": 1.425291,
+      "highPrice": 1.425291,
+      "lowPrice": 1.425291,
+      "closePrice": 1.425291,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680860000,
+      "openPrice": 1.425291,
+      "highPrice": 1.425291,
+      "lowPrice": 1.425291,
+      "closePrice": 1.425291,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680920000,
+      "openPrice": 1.422408,
+      "highPrice": 1.423639,
+      "lowPrice": 1.422408,
+      "closePrice": 1.423639,
+      "volume": 1047.04729151,
+      "amount": 0
+    },
+    {
+      "endTime": 1622680980000,
+      "openPrice": 1.423639,
+      "highPrice": 1.423639,
+      "lowPrice": 1.423639,
+      "closePrice": 1.423639,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681040000,
+      "openPrice": 1.423639,
+      "highPrice": 1.423639,
+      "lowPrice": 1.423639,
+      "closePrice": 1.423639,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681100000,
+      "openPrice": 1.425587,
+      "highPrice": 1.425587,
+      "lowPrice": 1.425587,
+      "closePrice": 1.425587,
+      "volume": 34.43689800,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681160000,
+      "openPrice": 1.423639,
+      "highPrice": 1.423639,
+      "lowPrice": 1.423639,
+      "closePrice": 1.423639,
+      "volume": 52.59879250,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681220000,
+      "openPrice": 1.421300,
+      "highPrice": 1.421300,
+      "lowPrice": 1.419746,
+      "closePrice": 1.419746,
+      "volume": 1330.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681280000,
+      "openPrice": 1.422969,
+      "highPrice": 1.422969,
+      "lowPrice": 1.420157,
+      "closePrice": 1.422268,
+      "volume": 30014.80739800,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681340000,
+      "openPrice": 1.419373,
+      "highPrice": 1.419373,
+      "lowPrice": 1.419373,
+      "closePrice": 1.419373,
+      "volume": 1015.39909900,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681400000,
+      "openPrice": 1.419373,
+      "highPrice": 1.419373,
+      "lowPrice": 1.419373,
+      "closePrice": 1.419373,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681460000,
+      "openPrice": 1.420999,
+      "highPrice": 1.422085,
+      "lowPrice": 1.420999,
+      "closePrice": 1.422085,
+      "volume": 36.80632546,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681520000,
+      "openPrice": 1.419231,
+      "highPrice": 1.419231,
+      "lowPrice": 1.418935,
+      "closePrice": 1.418935,
+      "volume": 54.79691140,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681580000,
+      "openPrice": 1.419294,
+      "highPrice": 1.420000,
+      "lowPrice": 1.419294,
+      "closePrice": 1.420000,
+      "volume": 189.67029900,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681640000,
+      "openPrice": 1.420000,
+      "highPrice": 1.420000,
+      "lowPrice": 1.420000,
+      "closePrice": 1.420000,
+      "volume": 21.11800000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681700000,
+      "openPrice": 1.420000,
+      "highPrice": 1.420000,
+      "lowPrice": 1.420000,
+      "closePrice": 1.420000,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681760000,
+      "openPrice": 1.420000,
+      "highPrice": 1.420000,
+      "lowPrice": 1.420000,
+      "closePrice": 1.420000,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681820000,
+      "openPrice": 1.422563,
+      "highPrice": 1.422563,
+      "lowPrice": 1.422563,
+      "closePrice": 1.422563,
+      "volume": 136.89355816,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681880000,
+      "openPrice": 1.421841,
+      "highPrice": 1.421841,
+      "lowPrice": 1.421841,
+      "closePrice": 1.421841,
+      "volume": 750.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622681940000,
+      "openPrice": 1.423602,
+      "highPrice": 1.423602,
+      "lowPrice": 1.423602,
+      "closePrice": 1.423602,
+      "volume": 34.65010400,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682000000,
+      "openPrice": 1.427244,
+      "highPrice": 1.427244,
+      "lowPrice": 1.427221,
+      "closePrice": 1.427221,
+      "volume": 98.03767342,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682060000,
+      "openPrice": 1.422167,
+      "highPrice": 1.422167,
+      "lowPrice": 1.422167,
+      "closePrice": 1.422167,
+      "volume": 2585.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682120000,
+      "openPrice": 1.422167,
+      "highPrice": 1.422167,
+      "lowPrice": 1.422167,
+      "closePrice": 1.422167,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682180000,
+      "openPrice": 1.425497,
+      "highPrice": 1.425798,
+      "lowPrice": 1.425497,
+      "closePrice": 1.425798,
+      "volume": 13700.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682240000,
+      "openPrice": 1.425798,
+      "highPrice": 1.425798,
+      "lowPrice": 1.425798,
+      "closePrice": 1.425798,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682300000,
+      "openPrice": 1.425798,
+      "highPrice": 1.425798,
+      "lowPrice": 1.425798,
+      "closePrice": 1.425798,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682360000,
+      "openPrice": 1.425798,
+      "highPrice": 1.425798,
+      "lowPrice": 1.425798,
+      "closePrice": 1.425798,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682420000,
+      "openPrice": 1.425798,
+      "highPrice": 1.425798,
+      "lowPrice": 1.425798,
+      "closePrice": 1.425798,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682480000,
+      "openPrice": 1.428342,
+      "highPrice": 1.428342,
+      "lowPrice": 1.428342,
+      "closePrice": 1.428342,
+      "volume": 32.28190447,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682540000,
+      "openPrice": 1.427396,
+      "highPrice": 1.428059,
+      "lowPrice": 1.427396,
+      "closePrice": 1.428059,
+      "volume": 346.29630409,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682600000,
+      "openPrice": 1.428059,
+      "highPrice": 1.428059,
+      "lowPrice": 1.428059,
+      "closePrice": 1.428059,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682660000,
+      "openPrice": 1.429900,
+      "highPrice": 1.431266,
+      "lowPrice": 1.429900,
+      "closePrice": 1.431266,
+      "volume": 346.15899658,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682720000,
+      "openPrice": 1.431266,
+      "highPrice": 1.431266,
+      "lowPrice": 1.431266,
+      "closePrice": 1.431266,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682780000,
+      "openPrice": 1.431246,
+      "highPrice": 1.431731,
+      "lowPrice": 1.431246,
+      "closePrice": 1.431278,
+      "volume": 4005.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682840000,
+      "openPrice": 1.431278,
+      "highPrice": 1.431278,
+      "lowPrice": 1.431278,
+      "closePrice": 1.431278,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682900000,
+      "openPrice": 1.430750,
+      "highPrice": 1.430750,
+      "lowPrice": 1.430750,
+      "closePrice": 1.430750,
+      "volume": 450.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622682960000,
+      "openPrice": 1.430750,
+      "highPrice": 1.430750,
+      "lowPrice": 1.430750,
+      "closePrice": 1.430750,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683020000,
+      "openPrice": 1.431255,
+      "highPrice": 1.431973,
+      "lowPrice": 1.431255,
+      "closePrice": 1.431973,
+      "volume": 2960.52928823,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683080000,
+      "openPrice": 1.432915,
+      "highPrice": 1.433999,
+      "lowPrice": 1.432915,
+      "closePrice": 1.433999,
+      "volume": 1281.87963236,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683140000,
+      "openPrice": 1.433286,
+      "highPrice": 1.433286,
+      "lowPrice": 1.433286,
+      "closePrice": 1.433286,
+      "volume": 10.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683200000,
+      "openPrice": 1.432034,
+      "highPrice": 1.432034,
+      "lowPrice": 1.432034,
+      "closePrice": 1.432034,
+      "volume": 139.19462518,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683260000,
+      "openPrice": 1.432034,
+      "highPrice": 1.432034,
+      "lowPrice": 1.432034,
+      "closePrice": 1.432034,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683320000,
+      "openPrice": 1.432034,
+      "highPrice": 1.432034,
+      "lowPrice": 1.432034,
+      "closePrice": 1.432034,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683380000,
+      "openPrice": 1.432034,
+      "highPrice": 1.432034,
+      "lowPrice": 1.432034,
+      "closePrice": 1.432034,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683440000,
+      "openPrice": 1.429553,
+      "highPrice": 1.429553,
+      "lowPrice": 1.428392,
+      "closePrice": 1.428392,
+      "volume": 4250.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683500000,
+      "openPrice": 1.429571,
+      "highPrice": 1.429571,
+      "lowPrice": 1.429436,
+      "closePrice": 1.429436,
+      "volume": 70.10938217,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683560000,
+      "openPrice": 1.429533,
+      "highPrice": 1.429533,
+      "lowPrice": 1.429533,
+      "closePrice": 1.429533,
+      "volume": 70.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683620000,
+      "openPrice": 1.429594,
+      "highPrice": 1.429594,
+      "lowPrice": 1.427719,
+      "closePrice": 1.427719,
+      "volume": 3460.11541692,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683680000,
+      "openPrice": 1.427719,
+      "highPrice": 1.427719,
+      "lowPrice": 1.427719,
+      "closePrice": 1.427719,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683740000,
+      "openPrice": 1.427719,
+      "highPrice": 1.427719,
+      "lowPrice": 1.427719,
+      "closePrice": 1.427719,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683800000,
+      "openPrice": 1.427719,
+      "highPrice": 1.427719,
+      "lowPrice": 1.427719,
+      "closePrice": 1.427719,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683860000,
+      "openPrice": 1.427321,
+      "highPrice": 1.427321,
+      "lowPrice": 1.427321,
+      "closePrice": 1.427321,
+      "volume": 50.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683920000,
+      "openPrice": 1.424011,
+      "highPrice": 1.424524,
+      "lowPrice": 1.424011,
+      "closePrice": 1.424011,
+      "volume": 4976.86649069,
+      "amount": 0
+    },
+    {
+      "endTime": 1622683980000,
+      "openPrice": 1.424010,
+      "highPrice": 1.424010,
+      "lowPrice": 1.421300,
+      "closePrice": 1.421300,
+      "volume": 1967.78240731,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684040000,
+      "openPrice": 1.422398,
+      "highPrice": 1.422398,
+      "lowPrice": 1.422398,
+      "closePrice": 1.422398,
+      "volume": 59.57149815,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684100000,
+      "openPrice": 1.422716,
+      "highPrice": 1.422716,
+      "lowPrice": 1.422716,
+      "closePrice": 1.422716,
+      "volume": 345.17923161,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684160000,
+      "openPrice": 1.423012,
+      "highPrice": 1.423012,
+      "lowPrice": 1.423012,
+      "closePrice": 1.423012,
+      "volume": 34.28043435,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684220000,
+      "openPrice": 1.425095,
+      "highPrice": 1.425095,
+      "lowPrice": 1.425095,
+      "closePrice": 1.425095,
+      "volume": 66.38983300,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684280000,
+      "openPrice": 1.424935,
+      "highPrice": 1.424935,
+      "lowPrice": 1.424935,
+      "closePrice": 1.424935,
+      "volume": 2873.31300000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684340000,
+      "openPrice": 1.424935,
+      "highPrice": 1.424935,
+      "lowPrice": 1.424935,
+      "closePrice": 1.424935,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684400000,
+      "openPrice": 1.424935,
+      "highPrice": 1.424935,
+      "lowPrice": 1.424935,
+      "closePrice": 1.424935,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684460000,
+      "openPrice": 1.424935,
+      "highPrice": 1.424935,
+      "lowPrice": 1.424935,
+      "closePrice": 1.424935,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684520000,
+      "openPrice": 1.424935,
+      "highPrice": 1.424935,
+      "lowPrice": 1.424935,
+      "closePrice": 1.424935,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684580000,
+      "openPrice": 1.424935,
+      "highPrice": 1.424935,
+      "lowPrice": 1.424935,
+      "closePrice": 1.424935,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684640000,
+      "openPrice": 1.420000,
+      "highPrice": 1.420000,
+      "lowPrice": 1.418930,
+      "closePrice": 1.418930,
+      "volume": 329.17001617,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684700000,
+      "openPrice": 1.418930,
+      "highPrice": 1.418930,
+      "lowPrice": 1.418930,
+      "closePrice": 1.418930,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684760000,
+      "openPrice": 1.418797,
+      "highPrice": 1.418797,
+      "lowPrice": 1.417262,
+      "closePrice": 1.417262,
+      "volume": 462.32661992,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684820000,
+      "openPrice": 1.417262,
+      "highPrice": 1.417262,
+      "lowPrice": 1.417262,
+      "closePrice": 1.417262,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684880000,
+      "openPrice": 1.417956,
+      "highPrice": 1.418000,
+      "lowPrice": 1.417956,
+      "closePrice": 1.418000,
+      "volume": 912.07800000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622684940000,
+      "openPrice": 1.418192,
+      "highPrice": 1.418192,
+      "lowPrice": 1.418192,
+      "closePrice": 1.418192,
+      "volume": 6.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685000000,
+      "openPrice": 1.418192,
+      "highPrice": 1.418192,
+      "lowPrice": 1.418192,
+      "closePrice": 1.418192,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685060000,
+      "openPrice": 1.417119,
+      "highPrice": 1.417119,
+      "lowPrice": 1.417000,
+      "closePrice": 1.417000,
+      "volume": 24.07800000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685120000,
+      "openPrice": 1.417000,
+      "highPrice": 1.417000,
+      "lowPrice": 1.417000,
+      "closePrice": 1.417000,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685180000,
+      "openPrice": 1.417000,
+      "highPrice": 1.417000,
+      "lowPrice": 1.417000,
+      "closePrice": 1.417000,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685240000,
+      "openPrice": 1.416299,
+      "highPrice": 1.416299,
+      "lowPrice": 1.410100,
+      "closePrice": 1.411437,
+      "volume": 22728.05727587,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685300000,
+      "openPrice": 1.411203,
+      "highPrice": 1.411203,
+      "lowPrice": 1.410100,
+      "closePrice": 1.411000,
+      "volume": 1800.18541430,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685360000,
+      "openPrice": 1.413000,
+      "highPrice": 1.413000,
+      "lowPrice": 1.412255,
+      "closePrice": 1.412255,
+      "volume": 84.01205984,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685420000,
+      "openPrice": 1.411034,
+      "highPrice": 1.411034,
+      "lowPrice": 1.409824,
+      "closePrice": 1.409824,
+      "volume": 26489.37447945,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685480000,
+      "openPrice": 1.409824,
+      "highPrice": 1.409824,
+      "lowPrice": 1.409824,
+      "closePrice": 1.409824,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685540000,
+      "openPrice": 1.410038,
+      "highPrice": 1.410038,
+      "lowPrice": 1.410038,
+      "closePrice": 1.410038,
+      "volume": 21.05796044,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685600000,
+      "openPrice": 1.410933,
+      "highPrice": 1.412496,
+      "lowPrice": 1.409973,
+      "closePrice": 1.409973,
+      "volume": 33075.43679033,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685660000,
+      "openPrice": 1.409972,
+      "highPrice": 1.409972,
+      "lowPrice": 1.408554,
+      "closePrice": 1.408554,
+      "volume": 637.79351907,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685720000,
+      "openPrice": 1.408753,
+      "highPrice": 1.408753,
+      "lowPrice": 1.408300,
+      "closePrice": 1.408300,
+      "volume": 26789.18365743,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685780000,
+      "openPrice": 1.408300,
+      "highPrice": 1.408300,
+      "lowPrice": 1.404000,
+      "closePrice": 1.407000,
+      "volume": 20661.34085734,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685840000,
+      "openPrice": 1.409000,
+      "highPrice": 1.410510,
+      "lowPrice": 1.409000,
+      "closePrice": 1.410510,
+      "volume": 1839.24549821,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685900000,
+      "openPrice": 1.409980,
+      "highPrice": 1.409980,
+      "lowPrice": 1.409980,
+      "closePrice": 1.409980,
+      "volume": 34.92430600,
+      "amount": 0
+    },
+    {
+      "endTime": 1622685960000,
+      "openPrice": 1.409980,
+      "highPrice": 1.409980,
+      "lowPrice": 1.409980,
+      "closePrice": 1.409980,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686020000,
+      "openPrice": 1.409000,
+      "highPrice": 1.409000,
+      "lowPrice": 1.409000,
+      "closePrice": 1.409000,
+      "volume": 12.07900000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686080000,
+      "openPrice": 1.410550,
+      "highPrice": 1.410550,
+      "lowPrice": 1.410550,
+      "closePrice": 1.410550,
+      "volume": 5.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686140000,
+      "openPrice": 1.412970,
+      "highPrice": 1.413767,
+      "lowPrice": 1.412970,
+      "closePrice": 1.413767,
+      "volume": 104.24878397,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686200000,
+      "openPrice": 1.413639,
+      "highPrice": 1.413639,
+      "lowPrice": 1.413639,
+      "closePrice": 1.413639,
+      "volume": 496.73607972,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686260000,
+      "openPrice": 1.410600,
+      "highPrice": 1.410600,
+      "lowPrice": 1.410600,
+      "closePrice": 1.410600,
+      "volume": 1800.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686320000,
+      "openPrice": 1.411035,
+      "highPrice": 1.412000,
+      "lowPrice": 1.411035,
+      "closePrice": 1.412000,
+      "volume": 2662.07900000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686380000,
+      "openPrice": 1.412266,
+      "highPrice": 1.412266,
+      "lowPrice": 1.412266,
+      "closePrice": 1.412266,
+      "volume": 5.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686440000,
+      "openPrice": 1.412856,
+      "highPrice": 1.412856,
+      "lowPrice": 1.412856,
+      "closePrice": 1.412856,
+      "volume": 69.80723800,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686500000,
+      "openPrice": 1.412652,
+      "highPrice": 1.412652,
+      "lowPrice": 1.412652,
+      "closePrice": 1.412652,
+      "volume": 5.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686560000,
+      "openPrice": 1.415000,
+      "highPrice": 1.416454,
+      "lowPrice": 1.415000,
+      "closePrice": 1.416454,
+      "volume": 328.73231747,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686620000,
+      "openPrice": 1.416454,
+      "highPrice": 1.416454,
+      "lowPrice": 1.416454,
+      "closePrice": 1.416454,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686680000,
+      "openPrice": 1.416454,
+      "highPrice": 1.416454,
+      "lowPrice": 1.416454,
+      "closePrice": 1.416454,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686740000,
+      "openPrice": 1.417000,
+      "highPrice": 1.417000,
+      "lowPrice": 1.417000,
+      "closePrice": 1.417000,
+      "volume": 3.47643400,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686800000,
+      "openPrice": 1.417000,
+      "highPrice": 1.417000,
+      "lowPrice": 1.417000,
+      "closePrice": 1.417000,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686860000,
+      "openPrice": 1.416202,
+      "highPrice": 1.416202,
+      "lowPrice": 1.416202,
+      "closePrice": 1.416202,
+      "volume": 35.26093089,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686920000,
+      "openPrice": 1.416999,
+      "highPrice": 1.417529,
+      "lowPrice": 1.416999,
+      "closePrice": 1.417529,
+      "volume": 1192.16591400,
+      "amount": 0
+    },
+    {
+      "endTime": 1622686980000,
+      "openPrice": 1.417529,
+      "highPrice": 1.417529,
+      "lowPrice": 1.417529,
+      "closePrice": 1.417529,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687040000,
+      "openPrice": 1.417999,
+      "highPrice": 1.418000,
+      "lowPrice": 1.417999,
+      "closePrice": 1.418000,
+      "volume": 512.07900000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687100000,
+      "openPrice": 1.418485,
+      "highPrice": 1.418485,
+      "lowPrice": 1.418485,
+      "closePrice": 1.418485,
+      "volume": 200.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687160000,
+      "openPrice": 1.418476,
+      "highPrice": 1.418505,
+      "lowPrice": 1.418476,
+      "closePrice": 1.418505,
+      "volume": 1671.18461200,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687220000,
+      "openPrice": 1.418177,
+      "highPrice": 1.418177,
+      "lowPrice": 1.417319,
+      "closePrice": 1.417319,
+      "volume": 31.78867527,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687280000,
+      "openPrice": 1.417319,
+      "highPrice": 1.417319,
+      "lowPrice": 1.417319,
+      "closePrice": 1.417319,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687340000,
+      "openPrice": 1.416688,
+      "highPrice": 1.416892,
+      "lowPrice": 1.414843,
+      "closePrice": 1.414843,
+      "volume": 351.96931855,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687400000,
+      "openPrice": 1.414843,
+      "highPrice": 1.414843,
+      "lowPrice": 1.414843,
+      "closePrice": 1.414843,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687460000,
+      "openPrice": 1.412260,
+      "highPrice": 1.412260,
+      "lowPrice": 1.410600,
+      "closePrice": 1.410600,
+      "volume": 28170.91223253,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687520000,
+      "openPrice": 1.410600,
+      "highPrice": 1.410600,
+      "lowPrice": 1.410600,
+      "closePrice": 1.410600,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687580000,
+      "openPrice": 1.411524,
+      "highPrice": 1.411524,
+      "lowPrice": 1.409547,
+      "closePrice": 1.409547,
+      "volume": 529.33493019,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687640000,
+      "openPrice": 1.411494,
+      "highPrice": 1.412999,
+      "lowPrice": 1.411494,
+      "closePrice": 1.412999,
+      "volume": 1317.08585399,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687700000,
+      "openPrice": 1.415000,
+      "highPrice": 1.416000,
+      "lowPrice": 1.415000,
+      "closePrice": 1.416000,
+      "volume": 812.07900000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687760000,
+      "openPrice": 1.416000,
+      "highPrice": 1.416000,
+      "lowPrice": 1.416000,
+      "closePrice": 1.416000,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687820000,
+      "openPrice": 1.415742,
+      "highPrice": 1.415742,
+      "lowPrice": 1.415742,
+      "closePrice": 1.415742,
+      "volume": 24.49651962,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687880000,
+      "openPrice": 1.415742,
+      "highPrice": 1.415742,
+      "lowPrice": 1.415742,
+      "closePrice": 1.415742,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622687940000,
+      "openPrice": 1.418380,
+      "highPrice": 1.420656,
+      "lowPrice": 1.418380,
+      "closePrice": 1.420656,
+      "volume": 10060.72633345,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688000000,
+      "openPrice": 1.420656,
+      "highPrice": 1.420656,
+      "lowPrice": 1.420656,
+      "closePrice": 1.420656,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688060000,
+      "openPrice": 1.420656,
+      "highPrice": 1.420656,
+      "lowPrice": 1.420656,
+      "closePrice": 1.420656,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688120000,
+      "openPrice": 1.420656,
+      "highPrice": 1.420656,
+      "lowPrice": 1.420656,
+      "closePrice": 1.420656,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688180000,
+      "openPrice": 1.418740,
+      "highPrice": 1.418740,
+      "lowPrice": 1.418379,
+      "closePrice": 1.418379,
+      "volume": 80.67558130,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688240000,
+      "openPrice": 1.416395,
+      "highPrice": 1.416395,
+      "lowPrice": 1.416395,
+      "closePrice": 1.416395,
+      "volume": 105.75445226,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688300000,
+      "openPrice": 1.418247,
+      "highPrice": 1.419999,
+      "lowPrice": 1.418247,
+      "closePrice": 1.419999,
+      "volume": 444.77062724,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688360000,
+      "openPrice": 1.417955,
+      "highPrice": 1.417955,
+      "lowPrice": 1.417082,
+      "closePrice": 1.417082,
+      "volume": 154.17632200,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688420000,
+      "openPrice": 1.417082,
+      "highPrice": 1.417082,
+      "lowPrice": 1.417082,
+      "closePrice": 1.417082,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688480000,
+      "openPrice": 1.417082,
+      "highPrice": 1.417082,
+      "lowPrice": 1.417082,
+      "closePrice": 1.417082,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688540000,
+      "openPrice": 1.417082,
+      "highPrice": 1.417082,
+      "lowPrice": 1.417082,
+      "closePrice": 1.417082,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688600000,
+      "openPrice": 1.417082,
+      "highPrice": 1.417082,
+      "lowPrice": 1.417082,
+      "closePrice": 1.417082,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688660000,
+      "openPrice": 1.417082,
+      "highPrice": 1.417082,
+      "lowPrice": 1.417082,
+      "closePrice": 1.417082,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688720000,
+      "openPrice": 1.420000,
+      "highPrice": 1.421375,
+      "lowPrice": 1.419280,
+      "closePrice": 1.419280,
+      "volume": 1054.05890580,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688780000,
+      "openPrice": 1.419280,
+      "highPrice": 1.419280,
+      "lowPrice": 1.419280,
+      "closePrice": 1.419280,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688840000,
+      "openPrice": 1.421000,
+      "highPrice": 1.421719,
+      "lowPrice": 1.421000,
+      "closePrice": 1.421719,
+      "volume": 66.72527800,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688900000,
+      "openPrice": 1.422657,
+      "highPrice": 1.422657,
+      "lowPrice": 1.422657,
+      "closePrice": 1.422657,
+      "volume": 5.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622688960000,
+      "openPrice": 1.423141,
+      "highPrice": 1.423216,
+      "lowPrice": 1.423141,
+      "closePrice": 1.423216,
+      "volume": 98.74483119,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689020000,
+      "openPrice": 1.423999,
+      "highPrice": 1.425000,
+      "lowPrice": 1.423999,
+      "closePrice": 1.425000,
+      "volume": 49.11287900,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689080000,
+      "openPrice": 1.425776,
+      "highPrice": 1.427315,
+      "lowPrice": 1.425776,
+      "closePrice": 1.427315,
+      "volume": 1140.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689140000,
+      "openPrice": 1.427315,
+      "highPrice": 1.427315,
+      "lowPrice": 1.427315,
+      "closePrice": 1.427315,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689200000,
+      "openPrice": 1.427315,
+      "highPrice": 1.427315,
+      "lowPrice": 1.427315,
+      "closePrice": 1.427315,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689260000,
+      "openPrice": 1.424040,
+      "highPrice": 1.424103,
+      "lowPrice": 1.422223,
+      "closePrice": 1.422223,
+      "volume": 1429.60704283,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689320000,
+      "openPrice": 1.422193,
+      "highPrice": 1.422193,
+      "lowPrice": 1.422193,
+      "closePrice": 1.422193,
+      "volume": 100.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689380000,
+      "openPrice": 1.422193,
+      "highPrice": 1.422193,
+      "lowPrice": 1.422193,
+      "closePrice": 1.422193,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689440000,
+      "openPrice": 1.422193,
+      "highPrice": 1.422193,
+      "lowPrice": 1.422193,
+      "closePrice": 1.422193,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689500000,
+      "openPrice": 1.422193,
+      "highPrice": 1.422193,
+      "lowPrice": 1.422193,
+      "closePrice": 1.422193,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689560000,
+      "openPrice": 1.422000,
+      "highPrice": 1.422000,
+      "lowPrice": 1.422000,
+      "closePrice": 1.422000,
+      "volume": 12.07900000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689620000,
+      "openPrice": 1.423000,
+      "highPrice": 1.426700,
+      "lowPrice": 1.423000,
+      "closePrice": 1.426700,
+      "volume": 6719.69194200,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689680000,
+      "openPrice": 1.425905,
+      "highPrice": 1.425905,
+      "lowPrice": 1.425905,
+      "closePrice": 1.425905,
+      "volume": 1400.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689740000,
+      "openPrice": 1.425947,
+      "highPrice": 1.425947,
+      "lowPrice": 1.425947,
+      "closePrice": 1.425947,
+      "volume": 562.49340722,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689800000,
+      "openPrice": 1.427000,
+      "highPrice": 1.428054,
+      "lowPrice": 1.427000,
+      "closePrice": 1.428054,
+      "volume": 57.31852787,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689860000,
+      "openPrice": 1.429109,
+      "highPrice": 1.429853,
+      "lowPrice": 1.429109,
+      "closePrice": 1.429844,
+      "volume": 28.99736689,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689920000,
+      "openPrice": 1.429844,
+      "highPrice": 1.429844,
+      "lowPrice": 1.429844,
+      "closePrice": 1.429844,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622689980000,
+      "openPrice": 1.428372,
+      "highPrice": 1.428999,
+      "lowPrice": 1.428372,
+      "closePrice": 1.428566,
+      "volume": 5543.16445734,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690040000,
+      "openPrice": 1.428566,
+      "highPrice": 1.428566,
+      "lowPrice": 1.428566,
+      "closePrice": 1.428566,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690100000,
+      "openPrice": 1.428922,
+      "highPrice": 1.428922,
+      "lowPrice": 1.428922,
+      "closePrice": 1.428922,
+      "volume": 278.64658000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690160000,
+      "openPrice": 1.425854,
+      "highPrice": 1.425854,
+      "lowPrice": 1.425490,
+      "closePrice": 1.425490,
+      "volume": 73.00000004,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690220000,
+      "openPrice": 1.425490,
+      "highPrice": 1.425490,
+      "lowPrice": 1.425490,
+      "closePrice": 1.425490,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690280000,
+      "openPrice": 1.425999,
+      "highPrice": 1.427302,
+      "lowPrice": 1.425999,
+      "closePrice": 1.427302,
+      "volume": 228.99779000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690340000,
+      "openPrice": 1.427302,
+      "highPrice": 1.427302,
+      "lowPrice": 1.427302,
+      "closePrice": 1.427302,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690400000,
+      "openPrice": 1.427644,
+      "highPrice": 1.427644,
+      "lowPrice": 1.427644,
+      "closePrice": 1.427644,
+      "volume": 2250.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690460000,
+      "openPrice": 1.427623,
+      "highPrice": 1.427623,
+      "lowPrice": 1.427623,
+      "closePrice": 1.427623,
+      "volume": 6.99736689,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690520000,
+      "openPrice": 1.427484,
+      "highPrice": 1.427484,
+      "lowPrice": 1.427484,
+      "closePrice": 1.427484,
+      "volume": 5.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690580000,
+      "openPrice": 1.427484,
+      "highPrice": 1.427484,
+      "lowPrice": 1.427484,
+      "closePrice": 1.427484,
+      "volume": 50.00050000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690640000,
+      "openPrice": 1.427484,
+      "highPrice": 1.427484,
+      "lowPrice": 1.427484,
+      "closePrice": 1.427484,
+      "volume": 407.99950000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690700000,
+      "openPrice": 1.429000,
+      "highPrice": 1.430000,
+      "lowPrice": 1.429000,
+      "closePrice": 1.429929,
+      "volume": 315.04417200,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690760000,
+      "openPrice": 1.429189,
+      "highPrice": 1.430207,
+      "lowPrice": 1.428747,
+      "closePrice": 1.430207,
+      "volume": 3112.00806973,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690820000,
+      "openPrice": 1.429407,
+      "highPrice": 1.429407,
+      "lowPrice": 1.429407,
+      "closePrice": 1.429407,
+      "volume": 18.39063917,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690880000,
+      "openPrice": 1.431000,
+      "highPrice": 1.431000,
+      "lowPrice": 1.431000,
+      "closePrice": 1.431000,
+      "volume": 12.07900000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622690940000,
+      "openPrice": 1.431349,
+      "highPrice": 1.432954,
+      "lowPrice": 1.431349,
+      "closePrice": 1.432954,
+      "volume": 282.39560561,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691000000,
+      "openPrice": 1.433270,
+      "highPrice": 1.433270,
+      "lowPrice": 1.433270,
+      "closePrice": 1.433270,
+      "volume": 25.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691060000,
+      "openPrice": 1.432775,
+      "highPrice": 1.432775,
+      "lowPrice": 1.432113,
+      "closePrice": 1.432113,
+      "volume": 653.68932152,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691120000,
+      "openPrice": 1.432113,
+      "highPrice": 1.432113,
+      "lowPrice": 1.432113,
+      "closePrice": 1.432113,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691180000,
+      "openPrice": 1.432396,
+      "highPrice": 1.432396,
+      "lowPrice": 1.432396,
+      "closePrice": 1.432396,
+      "volume": 20.62755700,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691240000,
+      "openPrice": 1.433000,
+      "highPrice": 1.433000,
+      "lowPrice": 1.433000,
+      "closePrice": 1.433000,
+      "volume": 3.43761900,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691300000,
+      "openPrice": 1.433000,
+      "highPrice": 1.434679,
+      "lowPrice": 1.433000,
+      "closePrice": 1.434679,
+      "volume": 105.12163778,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691360000,
+      "openPrice": 1.434636,
+      "highPrice": 1.435576,
+      "lowPrice": 1.434102,
+      "closePrice": 1.434102,
+      "volume": 31058.42453200,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691420000,
+      "openPrice": 1.433984,
+      "highPrice": 1.434956,
+      "lowPrice": 1.433283,
+      "closePrice": 1.433283,
+      "volume": 196.15299301,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691480000,
+      "openPrice": 1.432190,
+      "highPrice": 1.432190,
+      "lowPrice": 1.432190,
+      "closePrice": 1.432190,
+      "volume": 500.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691540000,
+      "openPrice": 1.433131,
+      "highPrice": 1.433131,
+      "lowPrice": 1.432324,
+      "closePrice": 1.432557,
+      "volume": 756.56198740,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691600000,
+      "openPrice": 1.432977,
+      "highPrice": 1.432977,
+      "lowPrice": 1.432977,
+      "closePrice": 1.432977,
+      "volume": 1000.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691660000,
+      "openPrice": 1.432384,
+      "highPrice": 1.432384,
+      "lowPrice": 1.432384,
+      "closePrice": 1.432384,
+      "volume": 855.13201519,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691720000,
+      "openPrice": 1.432053,
+      "highPrice": 1.432053,
+      "lowPrice": 1.432053,
+      "closePrice": 1.432053,
+      "volume": 33.00300000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691780000,
+      "openPrice": 1.432053,
+      "highPrice": 1.432053,
+      "lowPrice": 1.432053,
+      "closePrice": 1.432053,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691840000,
+      "openPrice": 1.430423,
+      "highPrice": 1.430423,
+      "lowPrice": 1.430423,
+      "closePrice": 1.430423,
+      "volume": 500.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691900000,
+      "openPrice": 1.430701,
+      "highPrice": 1.432046,
+      "lowPrice": 1.430701,
+      "closePrice": 1.432046,
+      "volume": 1231.71348240,
+      "amount": 0
+    },
+    {
+      "endTime": 1622691960000,
+      "openPrice": 1.433846,
+      "highPrice": 1.434970,
+      "lowPrice": 1.433846,
+      "closePrice": 1.434970,
+      "volume": 534.18412995,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692020000,
+      "openPrice": 1.435000,
+      "highPrice": 1.436367,
+      "lowPrice": 1.435000,
+      "closePrice": 1.435730,
+      "volume": 446.52153862,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692080000,
+      "openPrice": 1.436207,
+      "highPrice": 1.438291,
+      "lowPrice": 1.436207,
+      "closePrice": 1.437520,
+      "volume": 2355.77638200,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692140000,
+      "openPrice": 1.438642,
+      "highPrice": 1.440168,
+      "lowPrice": 1.438554,
+      "closePrice": 1.440168,
+      "volume": 183.82870567,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692200000,
+      "openPrice": 1.441367,
+      "highPrice": 1.443042,
+      "lowPrice": 1.441367,
+      "closePrice": 1.442407,
+      "volume": 14051.34536333,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692260000,
+      "openPrice": 1.442540,
+      "highPrice": 1.443369,
+      "lowPrice": 1.442540,
+      "closePrice": 1.443181,
+      "volume": 82.56679400,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692320000,
+      "openPrice": 1.442541,
+      "highPrice": 1.442541,
+      "lowPrice": 1.441102,
+      "closePrice": 1.441102,
+      "volume": 434.72222000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692380000,
+      "openPrice": 1.440790,
+      "highPrice": 1.442063,
+      "lowPrice": 1.440790,
+      "closePrice": 1.442063,
+      "volume": 382.34167393,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692440000,
+      "openPrice": 1.442354,
+      "highPrice": 1.442354,
+      "lowPrice": 1.442354,
+      "closePrice": 1.442354,
+      "volume": 32.72593986,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692500000,
+      "openPrice": 1.442131,
+      "highPrice": 1.442131,
+      "lowPrice": 1.442131,
+      "closePrice": 1.442131,
+      "volume": 347.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692560000,
+      "openPrice": 1.443000,
+      "highPrice": 1.443000,
+      "lowPrice": 1.443000,
+      "closePrice": 1.443000,
+      "volume": 5.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692620000,
+      "openPrice": 1.442373,
+      "highPrice": 1.442529,
+      "lowPrice": 1.441071,
+      "closePrice": 1.441071,
+      "volume": 6726.97331770,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692680000,
+      "openPrice": 1.443000,
+      "highPrice": 1.443000,
+      "lowPrice": 1.443000,
+      "closePrice": 1.443000,
+      "volume": 5.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692740000,
+      "openPrice": 1.443000,
+      "highPrice": 1.446046,
+      "lowPrice": 1.443000,
+      "closePrice": 1.445731,
+      "volume": 17680.53918281,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692800000,
+      "openPrice": 1.445530,
+      "highPrice": 1.446451,
+      "lowPrice": 1.445530,
+      "closePrice": 1.446017,
+      "volume": 1777.66865192,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692860000,
+      "openPrice": 1.446017,
+      "highPrice": 1.446017,
+      "lowPrice": 1.446017,
+      "closePrice": 1.446017,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692920000,
+      "openPrice": 1.445000,
+      "highPrice": 1.445699,
+      "lowPrice": 1.445000,
+      "closePrice": 1.445699,
+      "volume": 18.92504862,
+      "amount": 0
+    },
+    {
+      "endTime": 1622692980000,
+      "openPrice": 1.446017,
+      "highPrice": 1.446017,
+      "lowPrice": 1.446017,
+      "closePrice": 1.446017,
+      "volume": 62.28202747,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693040000,
+      "openPrice": 1.446720,
+      "highPrice": 1.447619,
+      "lowPrice": 1.446720,
+      "closePrice": 1.447350,
+      "volume": 1468.14560386,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693100000,
+      "openPrice": 1.447350,
+      "highPrice": 1.447350,
+      "lowPrice": 1.447350,
+      "closePrice": 1.447350,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693160000,
+      "openPrice": 1.444806,
+      "highPrice": 1.445792,
+      "lowPrice": 1.444806,
+      "closePrice": 1.445792,
+      "volume": 1060.57405996,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693220000,
+      "openPrice": 1.446000,
+      "highPrice": 1.446728,
+      "lowPrice": 1.446000,
+      "closePrice": 1.446728,
+      "volume": 98.34971100,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693280000,
+      "openPrice": 1.446728,
+      "highPrice": 1.446728,
+      "lowPrice": 1.446728,
+      "closePrice": 1.446728,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693340000,
+      "openPrice": 1.445791,
+      "highPrice": 1.445791,
+      "lowPrice": 1.445791,
+      "closePrice": 1.445791,
+      "volume": 1616.44155100,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693400000,
+      "openPrice": 1.445792,
+      "highPrice": 1.447633,
+      "lowPrice": 1.445792,
+      "closePrice": 1.447633,
+      "volume": 2132.01922279,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693460000,
+      "openPrice": 1.446628,
+      "highPrice": 1.446908,
+      "lowPrice": 1.446628,
+      "closePrice": 1.446908,
+      "volume": 102.93856996,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693520000,
+      "openPrice": 1.447547,
+      "highPrice": 1.447547,
+      "lowPrice": 1.446209,
+      "closePrice": 1.446209,
+      "volume": 4944.60568499,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693580000,
+      "openPrice": 1.447491,
+      "highPrice": 1.447491,
+      "lowPrice": 1.447491,
+      "closePrice": 1.447491,
+      "volume": 8.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693640000,
+      "openPrice": 1.447468,
+      "highPrice": 1.447468,
+      "lowPrice": 1.447468,
+      "closePrice": 1.447468,
+      "volume": 400.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693700000,
+      "openPrice": 1.448000,
+      "highPrice": 1.448622,
+      "lowPrice": 1.448000,
+      "closePrice": 1.448161,
+      "volume": 357.32500001,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693760000,
+      "openPrice": 1.447224,
+      "highPrice": 1.447224,
+      "lowPrice": 1.447224,
+      "closePrice": 1.447224,
+      "volume": 25.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693820000,
+      "openPrice": 1.447224,
+      "highPrice": 1.447224,
+      "lowPrice": 1.447224,
+      "closePrice": 1.447224,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693880000,
+      "openPrice": 1.447224,
+      "highPrice": 1.447224,
+      "lowPrice": 1.447224,
+      "closePrice": 1.447224,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622693940000,
+      "openPrice": 1.449000,
+      "highPrice": 1.449000,
+      "lowPrice": 1.449000,
+      "closePrice": 1.449000,
+      "volume": 12.08000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694000000,
+      "openPrice": 1.449900,
+      "highPrice": 1.449900,
+      "lowPrice": 1.449900,
+      "closePrice": 1.449900,
+      "volume": 39.66181464,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694060000,
+      "openPrice": 1.449900,
+      "highPrice": 1.449900,
+      "lowPrice": 1.449900,
+      "closePrice": 1.449900,
+      "volume": 3160.77680000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694120000,
+      "openPrice": 1.448839,
+      "highPrice": 1.450085,
+      "lowPrice": 1.448839,
+      "closePrice": 1.450085,
+      "volume": 2600.35454023,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694180000,
+      "openPrice": 1.450210,
+      "highPrice": 1.452821,
+      "lowPrice": 1.450210,
+      "closePrice": 1.452821,
+      "volume": 10538.24803176,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694240000,
+      "openPrice": 1.451061,
+      "highPrice": 1.451061,
+      "lowPrice": 1.450916,
+      "closePrice": 1.450916,
+      "volume": 394.50017300,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694300000,
+      "openPrice": 1.451701,
+      "highPrice": 1.451701,
+      "lowPrice": 1.451701,
+      "closePrice": 1.451701,
+      "volume": 0.69947400,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694360000,
+      "openPrice": 1.452000,
+      "highPrice": 1.452452,
+      "lowPrice": 1.452000,
+      "closePrice": 1.452452,
+      "volume": 4747.71379500,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694420000,
+      "openPrice": 1.451749,
+      "highPrice": 1.452034,
+      "lowPrice": 1.451739,
+      "closePrice": 1.451739,
+      "volume": 2521.49152444,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694480000,
+      "openPrice": 1.451668,
+      "highPrice": 1.451668,
+      "lowPrice": 1.451347,
+      "closePrice": 1.451347,
+      "volume": 622.49964516,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694540000,
+      "openPrice": 1.451347,
+      "highPrice": 1.451347,
+      "lowPrice": 1.451347,
+      "closePrice": 1.451347,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694600000,
+      "openPrice": 1.450411,
+      "highPrice": 1.450473,
+      "lowPrice": 1.450411,
+      "closePrice": 1.450473,
+      "volume": 161.82095500,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694660000,
+      "openPrice": 1.450999,
+      "highPrice": 1.450999,
+      "lowPrice": 1.450686,
+      "closePrice": 1.450869,
+      "volume": 5000.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694720000,
+      "openPrice": 1.450999,
+      "highPrice": 1.450999,
+      "lowPrice": 1.450999,
+      "closePrice": 1.450999,
+      "volume": 8205.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694780000,
+      "openPrice": 1.451000,
+      "highPrice": 1.452677,
+      "lowPrice": 1.451000,
+      "closePrice": 1.452677,
+      "volume": 254.44076883,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694840000,
+      "openPrice": 1.453000,
+      "highPrice": 1.453278,
+      "lowPrice": 1.453000,
+      "closePrice": 1.453278,
+      "volume": 662.56230006,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694900000,
+      "openPrice": 1.454674,
+      "highPrice": 1.454674,
+      "lowPrice": 1.454207,
+      "closePrice": 1.454207,
+      "volume": 28.56221198,
+      "amount": 0
+    },
+    {
+      "endTime": 1622694960000,
+      "openPrice": 1.454703,
+      "highPrice": 1.454703,
+      "lowPrice": 1.454674,
+      "closePrice": 1.454674,
+      "volume": 129.52640943,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695020000,
+      "openPrice": 1.451766,
+      "highPrice": 1.451938,
+      "lowPrice": 1.450649,
+      "closePrice": 1.451938,
+      "volume": 97.82940242,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695080000,
+      "openPrice": 1.451565,
+      "highPrice": 1.451565,
+      "lowPrice": 1.451301,
+      "closePrice": 1.451301,
+      "volume": 550.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695140000,
+      "openPrice": 1.452754,
+      "highPrice": 1.453204,
+      "lowPrice": 1.452754,
+      "closePrice": 1.453132,
+      "volume": 4000.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695200000,
+      "openPrice": 1.454000,
+      "highPrice": 1.454000,
+      "lowPrice": 1.454000,
+      "closePrice": 1.454000,
+      "volume": 343.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695260000,
+      "openPrice": 1.452967,
+      "highPrice": 1.452967,
+      "lowPrice": 1.452967,
+      "closePrice": 1.452967,
+      "volume": 93.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695320000,
+      "openPrice": 1.452311,
+      "highPrice": 1.452311,
+      "lowPrice": 1.452311,
+      "closePrice": 1.452311,
+      "volume": 135.67864600,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695380000,
+      "openPrice": 1.452228,
+      "highPrice": 1.452228,
+      "lowPrice": 1.452228,
+      "closePrice": 1.452228,
+      "volume": 98.98645392,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695440000,
+      "openPrice": 1.452951,
+      "highPrice": 1.452951,
+      "lowPrice": 1.452951,
+      "closePrice": 1.452951,
+      "volume": 33.90416000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695500000,
+      "openPrice": 1.452951,
+      "highPrice": 1.452951,
+      "lowPrice": 1.452951,
+      "closePrice": 1.452951,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695560000,
+      "openPrice": 1.452951,
+      "highPrice": 1.452951,
+      "lowPrice": 1.452951,
+      "closePrice": 1.452951,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695620000,
+      "openPrice": 1.452866,
+      "highPrice": 1.452866,
+      "lowPrice": 1.452866,
+      "closePrice": 1.452866,
+      "volume": 14.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695680000,
+      "openPrice": 1.452866,
+      "highPrice": 1.452866,
+      "lowPrice": 1.452866,
+      "closePrice": 1.452866,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695740000,
+      "openPrice": 1.452842,
+      "highPrice": 1.452842,
+      "lowPrice": 1.452842,
+      "closePrice": 1.452842,
+      "volume": 7.00341800,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695800000,
+      "openPrice": 1.452682,
+      "highPrice": 1.452682,
+      "lowPrice": 1.452682,
+      "closePrice": 1.452682,
+      "volume": 1356.41754300,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695860000,
+      "openPrice": 1.453023,
+      "highPrice": 1.453023,
+      "lowPrice": 1.453023,
+      "closePrice": 1.453023,
+      "volume": 67.81429400,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695920000,
+      "openPrice": 1.453560,
+      "highPrice": 1.453560,
+      "lowPrice": 1.453560,
+      "closePrice": 1.453560,
+      "volume": 154.10985100,
+      "amount": 0
+    },
+    {
+      "endTime": 1622695980000,
+      "openPrice": 1.453038,
+      "highPrice": 1.453038,
+      "lowPrice": 1.452683,
+      "closePrice": 1.452683,
+      "volume": 104.39592700,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696040000,
+      "openPrice": 1.452785,
+      "highPrice": 1.453049,
+      "lowPrice": 1.452785,
+      "closePrice": 1.453049,
+      "volume": 53.32897048,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696100000,
+      "openPrice": 1.453916,
+      "highPrice": 1.455000,
+      "lowPrice": 1.453916,
+      "closePrice": 1.455000,
+      "volume": 2732.85107280,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696160000,
+      "openPrice": 1.454999,
+      "highPrice": 1.454999,
+      "lowPrice": 1.454769,
+      "closePrice": 1.454769,
+      "volume": 3400.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696220000,
+      "openPrice": 1.454001,
+      "highPrice": 1.454218,
+      "lowPrice": 1.454000,
+      "closePrice": 1.454000,
+      "volume": 22686.39827907,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696280000,
+      "openPrice": 1.454062,
+      "highPrice": 1.454062,
+      "lowPrice": 1.453955,
+      "closePrice": 1.453955,
+      "volume": 87.22887700,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696340000,
+      "openPrice": 1.453292,
+      "highPrice": 1.454177,
+      "lowPrice": 1.452682,
+      "closePrice": 1.453389,
+      "volume": 3065.28390124,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696400000,
+      "openPrice": 1.453791,
+      "highPrice": 1.453791,
+      "lowPrice": 1.453791,
+      "closePrice": 1.453791,
+      "volume": 200.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696460000,
+      "openPrice": 1.453738,
+      "highPrice": 1.453738,
+      "lowPrice": 1.453738,
+      "closePrice": 1.453738,
+      "volume": 108.51568000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696520000,
+      "openPrice": 1.454999,
+      "highPrice": 1.457360,
+      "lowPrice": 1.454999,
+      "closePrice": 1.457272,
+      "volume": 4398.25651846,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696580000,
+      "openPrice": 1.456851,
+      "highPrice": 1.458527,
+      "lowPrice": 1.456336,
+      "closePrice": 1.458527,
+      "volume": 576.45475398,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696640000,
+      "openPrice": 1.458528,
+      "highPrice": 1.459801,
+      "lowPrice": 1.458528,
+      "closePrice": 1.459801,
+      "volume": 4219.59729400,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696700000,
+      "openPrice": 1.459801,
+      "highPrice": 1.462651,
+      "lowPrice": 1.459800,
+      "closePrice": 1.462651,
+      "volume": 44222.65023513,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696760000,
+      "openPrice": 1.461809,
+      "highPrice": 1.462189,
+      "lowPrice": 1.461250,
+      "closePrice": 1.461250,
+      "volume": 2200.75328151,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696820000,
+      "openPrice": 1.460201,
+      "highPrice": 1.460724,
+      "lowPrice": 1.459992,
+      "closePrice": 1.460724,
+      "volume": 1943.05698795,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696880000,
+      "openPrice": 1.462020,
+      "highPrice": 1.463849,
+      "lowPrice": 1.461965,
+      "closePrice": 1.463849,
+      "volume": 8876.14045096,
+      "amount": 0
+    },
+    {
+      "endTime": 1622696940000,
+      "openPrice": 1.463850,
+      "highPrice": 1.463890,
+      "lowPrice": 1.463771,
+      "closePrice": 1.463890,
+      "volume": 1761.81835500,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697000000,
+      "openPrice": 1.463936,
+      "highPrice": 1.464749,
+      "lowPrice": 1.463936,
+      "closePrice": 1.464749,
+      "volume": 909.94630699,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697060000,
+      "openPrice": 1.464750,
+      "highPrice": 1.466205,
+      "lowPrice": 1.464750,
+      "closePrice": 1.466060,
+      "volume": 1682.93549349,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697120000,
+      "openPrice": 1.466060,
+      "highPrice": 1.467726,
+      "lowPrice": 1.466060,
+      "closePrice": 1.467726,
+      "volume": 28182.50603024,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697180000,
+      "openPrice": 1.466730,
+      "highPrice": 1.466730,
+      "lowPrice": 1.463163,
+      "closePrice": 1.463163,
+      "volume": 15002.13971621,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697240000,
+      "openPrice": 1.462557,
+      "highPrice": 1.464285,
+      "lowPrice": 1.462557,
+      "closePrice": 1.464285,
+      "volume": 18.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697300000,
+      "openPrice": 1.462991,
+      "highPrice": 1.463645,
+      "lowPrice": 1.462207,
+      "closePrice": 1.463645,
+      "volume": 1389.25376461,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697360000,
+      "openPrice": 1.464886,
+      "highPrice": 1.465000,
+      "lowPrice": 1.464886,
+      "closePrice": 1.464999,
+      "volume": 231.27460751,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697420000,
+      "openPrice": 1.465000,
+      "highPrice": 1.467509,
+      "lowPrice": 1.465000,
+      "closePrice": 1.467509,
+      "volume": 1590.26400126,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697480000,
+      "openPrice": 1.466637,
+      "highPrice": 1.466761,
+      "lowPrice": 1.465981,
+      "closePrice": 1.465981,
+      "volume": 542.88970499,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697540000,
+      "openPrice": 1.465485,
+      "highPrice": 1.465934,
+      "lowPrice": 1.465470,
+      "closePrice": 1.465470,
+      "volume": 2132.48970147,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697600000,
+      "openPrice": 1.465000,
+      "highPrice": 1.466026,
+      "lowPrice": 1.465000,
+      "closePrice": 1.465487,
+      "volume": 900.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697660000,
+      "openPrice": 1.463426,
+      "highPrice": 1.463426,
+      "lowPrice": 1.461078,
+      "closePrice": 1.461078,
+      "volume": 5773.73466648,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697720000,
+      "openPrice": 1.462653,
+      "highPrice": 1.462862,
+      "lowPrice": 1.462614,
+      "closePrice": 1.462862,
+      "volume": 1494.68154705,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697780000,
+      "openPrice": 1.460925,
+      "highPrice": 1.461913,
+      "lowPrice": 1.460924,
+      "closePrice": 1.461913,
+      "volume": 638.51824503,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697840000,
+      "openPrice": 1.461790,
+      "highPrice": 1.461790,
+      "lowPrice": 1.461383,
+      "closePrice": 1.461383,
+      "volume": 1432.63830532,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697900000,
+      "openPrice": 1.462408,
+      "highPrice": 1.464042,
+      "lowPrice": 1.462408,
+      "closePrice": 1.464042,
+      "volume": 2600.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622697960000,
+      "openPrice": 1.462218,
+      "highPrice": 1.462485,
+      "lowPrice": 1.462218,
+      "closePrice": 1.462485,
+      "volume": 675.32715300,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698020000,
+      "openPrice": 1.462484,
+      "highPrice": 1.462484,
+      "lowPrice": 1.462249,
+      "closePrice": 1.462249,
+      "volume": 816.83878000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698080000,
+      "openPrice": 1.462008,
+      "highPrice": 1.462008,
+      "lowPrice": 1.462008,
+      "closePrice": 1.462008,
+      "volume": 35.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698140000,
+      "openPrice": 1.461315,
+      "highPrice": 1.461315,
+      "lowPrice": 1.461315,
+      "closePrice": 1.461315,
+      "volume": 800.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698200000,
+      "openPrice": 1.460743,
+      "highPrice": 1.461014,
+      "lowPrice": 1.460743,
+      "closePrice": 1.461014,
+      "volume": 6674.53943079,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698260000,
+      "openPrice": 1.460000,
+      "highPrice": 1.460000,
+      "lowPrice": 1.456085,
+      "closePrice": 1.456085,
+      "volume": 66193.77479665,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698320000,
+      "openPrice": 1.455501,
+      "highPrice": 1.458796,
+      "lowPrice": 1.455343,
+      "closePrice": 1.458796,
+      "volume": 710.23559468,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698380000,
+      "openPrice": 1.457159,
+      "highPrice": 1.458886,
+      "lowPrice": 1.457159,
+      "closePrice": 1.458886,
+      "volume": 1608.16332034,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698440000,
+      "openPrice": 1.458305,
+      "highPrice": 1.458305,
+      "lowPrice": 1.457095,
+      "closePrice": 1.457095,
+      "volume": 2040.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698500000,
+      "openPrice": 1.457030,
+      "highPrice": 1.457030,
+      "lowPrice": 1.457030,
+      "closePrice": 1.457030,
+      "volume": 5990.41533559,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698560000,
+      "openPrice": 1.457031,
+      "highPrice": 1.457031,
+      "lowPrice": 1.457031,
+      "closePrice": 1.457031,
+      "volume": 40.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698620000,
+      "openPrice": 1.457436,
+      "highPrice": 1.460000,
+      "lowPrice": 1.456773,
+      "closePrice": 1.459999,
+      "volume": 8631.37085752,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698680000,
+      "openPrice": 1.460000,
+      "highPrice": 1.462024,
+      "lowPrice": 1.460000,
+      "closePrice": 1.462024,
+      "volume": 8000.00001331,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698740000,
+      "openPrice": 1.461905,
+      "highPrice": 1.466234,
+      "lowPrice": 1.461905,
+      "closePrice": 1.466086,
+      "volume": 22081.43987700,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698800000,
+      "openPrice": 1.464426,
+      "highPrice": 1.464999,
+      "lowPrice": 1.464047,
+      "closePrice": 1.464999,
+      "volume": 5866.26956946,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698860000,
+      "openPrice": 1.464978,
+      "highPrice": 1.464979,
+      "lowPrice": 1.464394,
+      "closePrice": 1.464394,
+      "volume": 566.31122493,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698920000,
+      "openPrice": 1.465000,
+      "highPrice": 1.467749,
+      "lowPrice": 1.465000,
+      "closePrice": 1.467729,
+      "volume": 3613.90448258,
+      "amount": 0
+    },
+    {
+      "endTime": 1622698980000,
+      "openPrice": 1.467999,
+      "highPrice": 1.468874,
+      "lowPrice": 1.467573,
+      "closePrice": 1.468453,
+      "volume": 3201.01869340,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699040000,
+      "openPrice": 1.468254,
+      "highPrice": 1.468254,
+      "lowPrice": 1.465870,
+      "closePrice": 1.466392,
+      "volume": 9979.08478500,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699100000,
+      "openPrice": 1.466392,
+      "highPrice": 1.468990,
+      "lowPrice": 1.466382,
+      "closePrice": 1.468990,
+      "volume": 10775.70411319,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699160000,
+      "openPrice": 1.468989,
+      "highPrice": 1.469000,
+      "lowPrice": 1.468989,
+      "closePrice": 1.469000,
+      "volume": 17831.27848444,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699220000,
+      "openPrice": 1.468291,
+      "highPrice": 1.469000,
+      "lowPrice": 1.468291,
+      "closePrice": 1.468470,
+      "volume": 29166.54098356,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699280000,
+      "openPrice": 1.468632,
+      "highPrice": 1.469000,
+      "lowPrice": 1.468188,
+      "closePrice": 1.469000,
+      "volume": 1892.15556521,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699340000,
+      "openPrice": 1.468999,
+      "highPrice": 1.469000,
+      "lowPrice": 1.468999,
+      "closePrice": 1.469000,
+      "volume": 21795.77927061,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699400000,
+      "openPrice": 1.468940,
+      "highPrice": 1.469000,
+      "lowPrice": 1.465125,
+      "closePrice": 1.468064,
+      "volume": 102693.95589930,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699460000,
+      "openPrice": 1.468150,
+      "highPrice": 1.468990,
+      "lowPrice": 1.468150,
+      "closePrice": 1.468474,
+      "volume": 11588.58924068,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699520000,
+      "openPrice": 1.468750,
+      "highPrice": 1.468989,
+      "lowPrice": 1.468750,
+      "closePrice": 1.468989,
+      "volume": 574.42872581,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699580000,
+      "openPrice": 1.468990,
+      "highPrice": 1.468990,
+      "lowPrice": 1.468990,
+      "closePrice": 1.468990,
+      "volume": 1121.29056573,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699640000,
+      "openPrice": 1.468990,
+      "highPrice": 1.468990,
+      "lowPrice": 1.468989,
+      "closePrice": 1.468989,
+      "volume": 1200.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699700000,
+      "openPrice": 1.468990,
+      "highPrice": 1.468990,
+      "lowPrice": 1.468989,
+      "closePrice": 1.468990,
+      "volume": 1504.97419499,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699760000,
+      "openPrice": 1.468999,
+      "highPrice": 1.469700,
+      "lowPrice": 1.468999,
+      "closePrice": 1.468999,
+      "volume": 4522.19793915,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699820000,
+      "openPrice": 1.469000,
+      "highPrice": 1.470410,
+      "lowPrice": 1.469000,
+      "closePrice": 1.470410,
+      "volume": 82420.59624680,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699880000,
+      "openPrice": 1.470411,
+      "highPrice": 1.472000,
+      "lowPrice": 1.470411,
+      "closePrice": 1.471853,
+      "volume": 22949.14650611,
+      "amount": 0
+    },
+    {
+      "endTime": 1622699940000,
+      "openPrice": 1.471854,
+      "highPrice": 1.473896,
+      "lowPrice": 1.471854,
+      "closePrice": 1.473822,
+      "volume": 13373.80983412,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700000000,
+      "openPrice": 1.473407,
+      "highPrice": 1.473617,
+      "lowPrice": 1.473000,
+      "closePrice": 1.473617,
+      "volume": 8827.76518993,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700060000,
+      "openPrice": 1.474000,
+      "highPrice": 1.474442,
+      "lowPrice": 1.473849,
+      "closePrice": 1.474442,
+      "volume": 1612.41862540,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700120000,
+      "openPrice": 1.474646,
+      "highPrice": 1.474646,
+      "lowPrice": 1.471973,
+      "closePrice": 1.471973,
+      "volume": 15462.14663467,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700180000,
+      "openPrice": 1.471524,
+      "highPrice": 1.471666,
+      "lowPrice": 1.468989,
+      "closePrice": 1.470360,
+      "volume": 2248.69947261,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700240000,
+      "openPrice": 1.469496,
+      "highPrice": 1.469496,
+      "lowPrice": 1.467263,
+      "closePrice": 1.467838,
+      "volume": 3142.81058499,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700300000,
+      "openPrice": 1.467624,
+      "highPrice": 1.468153,
+      "lowPrice": 1.463299,
+      "closePrice": 1.463299,
+      "volume": 3277.26237032,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700360000,
+      "openPrice": 1.465500,
+      "highPrice": 1.466647,
+      "lowPrice": 1.465500,
+      "closePrice": 1.466000,
+      "volume": 9576.82229787,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700420000,
+      "openPrice": 1.466000,
+      "highPrice": 1.468359,
+      "lowPrice": 1.466000,
+      "closePrice": 1.468359,
+      "volume": 49133.82819399,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700480000,
+      "openPrice": 1.466678,
+      "highPrice": 1.468625,
+      "lowPrice": 1.466677,
+      "closePrice": 1.468344,
+      "volume": 2556.94768488,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700540000,
+      "openPrice": 1.468855,
+      "highPrice": 1.468855,
+      "lowPrice": 1.468855,
+      "closePrice": 1.468855,
+      "volume": 60.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700600000,
+      "openPrice": 1.467574,
+      "highPrice": 1.467574,
+      "lowPrice": 1.466903,
+      "closePrice": 1.466903,
+      "volume": 5891.40690820,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700660000,
+      "openPrice": 1.467220,
+      "highPrice": 1.468157,
+      "lowPrice": 1.466787,
+      "closePrice": 1.467689,
+      "volume": 580.66437078,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700720000,
+      "openPrice": 1.468087,
+      "highPrice": 1.468087,
+      "lowPrice": 1.465756,
+      "closePrice": 1.466366,
+      "volume": 7243.77633457,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700780000,
+      "openPrice": 1.465855,
+      "highPrice": 1.465855,
+      "lowPrice": 1.465132,
+      "closePrice": 1.465132,
+      "volume": 2081.95658900,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700840000,
+      "openPrice": 1.466600,
+      "highPrice": 1.466600,
+      "lowPrice": 1.466526,
+      "closePrice": 1.466526,
+      "volume": 30.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700900000,
+      "openPrice": 1.466001,
+      "highPrice": 1.466001,
+      "lowPrice": 1.466001,
+      "closePrice": 1.466001,
+      "volume": 31.58753209,
+      "amount": 0
+    },
+    {
+      "endTime": 1622700960000,
+      "openPrice": 1.466000,
+      "highPrice": 1.466000,
+      "lowPrice": 1.462076,
+      "closePrice": 1.462076,
+      "volume": 19836.01039232,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701020000,
+      "openPrice": 1.460365,
+      "highPrice": 1.461745,
+      "lowPrice": 1.460365,
+      "closePrice": 1.461745,
+      "volume": 639.20303400,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701080000,
+      "openPrice": 1.462357,
+      "highPrice": 1.462766,
+      "lowPrice": 1.460473,
+      "closePrice": 1.460473,
+      "volume": 1559.66673509,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701140000,
+      "openPrice": 1.460758,
+      "highPrice": 1.460803,
+      "lowPrice": 1.460758,
+      "closePrice": 1.460803,
+      "volume": 356.75438100,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701200000,
+      "openPrice": 1.462318,
+      "highPrice": 1.462318,
+      "lowPrice": 1.461311,
+      "closePrice": 1.462145,
+      "volume": 631.48484343,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701260000,
+      "openPrice": 1.462145,
+      "highPrice": 1.464189,
+      "lowPrice": 1.462145,
+      "closePrice": 1.464189,
+      "volume": 2932.25571200,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701320000,
+      "openPrice": 1.462909,
+      "highPrice": 1.463687,
+      "lowPrice": 1.462909,
+      "closePrice": 1.463687,
+      "volume": 467.25677396,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701380000,
+      "openPrice": 1.464131,
+      "highPrice": 1.464131,
+      "lowPrice": 1.463703,
+      "closePrice": 1.463811,
+      "volume": 2861.20018513,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701440000,
+      "openPrice": 1.462375,
+      "highPrice": 1.462375,
+      "lowPrice": 1.462192,
+      "closePrice": 1.462268,
+      "volume": 6706.78324084,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701500000,
+      "openPrice": 1.463557,
+      "highPrice": 1.466433,
+      "lowPrice": 1.463557,
+      "closePrice": 1.466433,
+      "volume": 428.85092963,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701560000,
+      "openPrice": 1.466475,
+      "highPrice": 1.466475,
+      "lowPrice": 1.464394,
+      "closePrice": 1.464862,
+      "volume": 253.85404300,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701620000,
+      "openPrice": 1.464670,
+      "highPrice": 1.464974,
+      "lowPrice": 1.463006,
+      "closePrice": 1.463597,
+      "volume": 8318.33615739,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701680000,
+      "openPrice": 1.465297,
+      "highPrice": 1.465297,
+      "lowPrice": 1.463245,
+      "closePrice": 1.463245,
+      "volume": 3873.46725129,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701740000,
+      "openPrice": 1.464787,
+      "highPrice": 1.465528,
+      "lowPrice": 1.464639,
+      "closePrice": 1.464639,
+      "volume": 1841.31942080,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701800000,
+      "openPrice": 1.465103,
+      "highPrice": 1.465103,
+      "lowPrice": 1.464382,
+      "closePrice": 1.464382,
+      "volume": 635.46258800,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701860000,
+      "openPrice": 1.464695,
+      "highPrice": 1.465517,
+      "lowPrice": 1.464573,
+      "closePrice": 1.465158,
+      "volume": 12856.48763791,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701920000,
+      "openPrice": 1.465159,
+      "highPrice": 1.465159,
+      "lowPrice": 1.463212,
+      "closePrice": 1.463782,
+      "volume": 4469.39561214,
+      "amount": 0
+    },
+    {
+      "endTime": 1622701980000,
+      "openPrice": 1.463464,
+      "highPrice": 1.465754,
+      "lowPrice": 1.463464,
+      "closePrice": 1.464527,
+      "volume": 1728.91197059,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702040000,
+      "openPrice": 1.465849,
+      "highPrice": 1.466006,
+      "lowPrice": 1.465006,
+      "closePrice": 1.465006,
+      "volume": 1570.85926392,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702100000,
+      "openPrice": 1.465562,
+      "highPrice": 1.466127,
+      "lowPrice": 1.465390,
+      "closePrice": 1.465390,
+      "volume": 537.15298600,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702160000,
+      "openPrice": 1.465907,
+      "highPrice": 1.466776,
+      "lowPrice": 1.465352,
+      "closePrice": 1.466438,
+      "volume": 3945.08038790,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702220000,
+      "openPrice": 1.466754,
+      "highPrice": 1.466777,
+      "lowPrice": 1.466754,
+      "closePrice": 1.466777,
+      "volume": 825.09429789,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702280000,
+      "openPrice": 1.467116,
+      "highPrice": 1.467116,
+      "lowPrice": 1.467116,
+      "closePrice": 1.467116,
+      "volume": 33.57505300,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702340000,
+      "openPrice": 1.466842,
+      "highPrice": 1.467758,
+      "lowPrice": 1.466842,
+      "closePrice": 1.467647,
+      "volume": 15580.75728619,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702400000,
+      "openPrice": 1.467646,
+      "highPrice": 1.468914,
+      "lowPrice": 1.466842,
+      "closePrice": 1.468914,
+      "volume": 5016.51374714,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702460000,
+      "openPrice": 1.468914,
+      "highPrice": 1.468914,
+      "lowPrice": 1.468914,
+      "closePrice": 1.468914,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702520000,
+      "openPrice": 1.468989,
+      "highPrice": 1.473000,
+      "lowPrice": 1.468989,
+      "closePrice": 1.472340,
+      "volume": 6005.24650056,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702580000,
+      "openPrice": 1.471680,
+      "highPrice": 1.471680,
+      "lowPrice": 1.470739,
+      "closePrice": 1.470739,
+      "volume": 1819.51907934,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702640000,
+      "openPrice": 1.470737,
+      "highPrice": 1.471206,
+      "lowPrice": 1.470737,
+      "closePrice": 1.470814,
+      "volume": 2205.48258729,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702700000,
+      "openPrice": 1.471000,
+      "highPrice": 1.471000,
+      "lowPrice": 1.470999,
+      "closePrice": 1.470999,
+      "volume": 502.61812900,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702760000,
+      "openPrice": 1.472409,
+      "highPrice": 1.473000,
+      "lowPrice": 1.472409,
+      "closePrice": 1.472822,
+      "volume": 3653.77448156,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702820000,
+      "openPrice": 1.472085,
+      "highPrice": 1.473645,
+      "lowPrice": 1.472085,
+      "closePrice": 1.473000,
+      "volume": 16995.92146441,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702880000,
+      "openPrice": 1.473000,
+      "highPrice": 1.473000,
+      "lowPrice": 1.470843,
+      "closePrice": 1.470888,
+      "volume": 9076.39884748,
+      "amount": 0
+    },
+    {
+      "endTime": 1622702940000,
+      "openPrice": 1.470813,
+      "highPrice": 1.472490,
+      "lowPrice": 1.469931,
+      "closePrice": 1.472443,
+      "volume": 18548.42214262,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703000000,
+      "openPrice": 1.472941,
+      "highPrice": 1.472941,
+      "lowPrice": 1.471588,
+      "closePrice": 1.471588,
+      "volume": 407.56221889,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703060000,
+      "openPrice": 1.472737,
+      "highPrice": 1.472737,
+      "lowPrice": 1.471679,
+      "closePrice": 1.471679,
+      "volume": 3419.30216094,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703120000,
+      "openPrice": 1.471609,
+      "highPrice": 1.472847,
+      "lowPrice": 1.470959,
+      "closePrice": 1.471237,
+      "volume": 3772.74524970,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703180000,
+      "openPrice": 1.471967,
+      "highPrice": 1.472823,
+      "lowPrice": 1.471077,
+      "closePrice": 1.472405,
+      "volume": 2047.63110733,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703240000,
+      "openPrice": 1.472257,
+      "highPrice": 1.472523,
+      "lowPrice": 1.471395,
+      "closePrice": 1.471545,
+      "volume": 1320.12469459,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703300000,
+      "openPrice": 1.471138,
+      "highPrice": 1.471730,
+      "lowPrice": 1.471138,
+      "closePrice": 1.471730,
+      "volume": 1658.37828663,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703360000,
+      "openPrice": 1.472000,
+      "highPrice": 1.472000,
+      "lowPrice": 1.472000,
+      "closePrice": 1.472000,
+      "volume": 236.74124066,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703420000,
+      "openPrice": 1.471999,
+      "highPrice": 1.471999,
+      "lowPrice": 1.471999,
+      "closePrice": 1.471999,
+      "volume": 158.97379850,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703480000,
+      "openPrice": 1.472000,
+      "highPrice": 1.473322,
+      "lowPrice": 1.471999,
+      "closePrice": 1.472977,
+      "volume": 7028.66352444,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703540000,
+      "openPrice": 1.472209,
+      "highPrice": 1.473401,
+      "lowPrice": 1.472209,
+      "closePrice": 1.473321,
+      "volume": 1885.34131300,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703600000,
+      "openPrice": 1.473304,
+      "highPrice": 1.475000,
+      "lowPrice": 1.473152,
+      "closePrice": 1.475000,
+      "volume": 16945.98221366,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703660000,
+      "openPrice": 1.475000,
+      "highPrice": 1.475000,
+      "lowPrice": 1.475000,
+      "closePrice": 1.475000,
+      "volume": 2174.08943150,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703720000,
+      "openPrice": 1.474000,
+      "highPrice": 1.474329,
+      "lowPrice": 1.472491,
+      "closePrice": 1.474329,
+      "volume": 3167.41945177,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703780000,
+      "openPrice": 1.474108,
+      "highPrice": 1.474108,
+      "lowPrice": 1.470983,
+      "closePrice": 1.471499,
+      "volume": 42302.71175307,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703840000,
+      "openPrice": 1.470000,
+      "highPrice": 1.470000,
+      "lowPrice": 1.470000,
+      "closePrice": 1.470000,
+      "volume": 1138.56867274,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703900000,
+      "openPrice": 1.470000,
+      "highPrice": 1.470873,
+      "lowPrice": 1.470000,
+      "closePrice": 1.470873,
+      "volume": 3047.99591490,
+      "amount": 0
+    },
+    {
+      "endTime": 1622703960000,
+      "openPrice": 1.471001,
+      "highPrice": 1.471001,
+      "lowPrice": 1.470001,
+      "closePrice": 1.470001,
+      "volume": 8602.74161498,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704020000,
+      "openPrice": 1.470000,
+      "highPrice": 1.470001,
+      "lowPrice": 1.466967,
+      "closePrice": 1.466967,
+      "volume": 13775.80070603,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704080000,
+      "openPrice": 1.467148,
+      "highPrice": 1.468984,
+      "lowPrice": 1.467148,
+      "closePrice": 1.468450,
+      "volume": 1971.11186245,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704140000,
+      "openPrice": 1.468505,
+      "highPrice": 1.468951,
+      "lowPrice": 1.467809,
+      "closePrice": 1.467970,
+      "volume": 7823.00932779,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704200000,
+      "openPrice": 1.468119,
+      "highPrice": 1.468677,
+      "lowPrice": 1.467747,
+      "closePrice": 1.468677,
+      "volume": 3767.19633100,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704260000,
+      "openPrice": 1.468627,
+      "highPrice": 1.468922,
+      "lowPrice": 1.468000,
+      "closePrice": 1.468718,
+      "volume": 18836.21998904,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704320000,
+      "openPrice": 1.468701,
+      "highPrice": 1.468701,
+      "lowPrice": 1.465000,
+      "closePrice": 1.465001,
+      "volume": 23013.25225771,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704380000,
+      "openPrice": 1.465000,
+      "highPrice": 1.465000,
+      "lowPrice": 1.464527,
+      "closePrice": 1.464527,
+      "volume": 6162.94815253,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704440000,
+      "openPrice": 1.463978,
+      "highPrice": 1.465311,
+      "lowPrice": 1.463978,
+      "closePrice": 1.464801,
+      "volume": 4208.67748158,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704500000,
+      "openPrice": 1.465257,
+      "highPrice": 1.465439,
+      "lowPrice": 1.464513,
+      "closePrice": 1.464513,
+      "volume": 3846.51038763,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704560000,
+      "openPrice": 1.462364,
+      "highPrice": 1.464395,
+      "lowPrice": 1.462364,
+      "closePrice": 1.464395,
+      "volume": 109.35222076,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704620000,
+      "openPrice": 1.464606,
+      "highPrice": 1.464606,
+      "lowPrice": 1.464497,
+      "closePrice": 1.464497,
+      "volume": 125.69052724,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704680000,
+      "openPrice": 1.464146,
+      "highPrice": 1.464313,
+      "lowPrice": 1.464014,
+      "closePrice": 1.464014,
+      "volume": 3585.68453013,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704740000,
+      "openPrice": 1.464210,
+      "highPrice": 1.464210,
+      "lowPrice": 1.464210,
+      "closePrice": 1.464210,
+      "volume": 613.45875900,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704800000,
+      "openPrice": 1.463338,
+      "highPrice": 1.463622,
+      "lowPrice": 1.463338,
+      "closePrice": 1.463338,
+      "volume": 3838.65033203,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704860000,
+      "openPrice": 1.463454,
+      "highPrice": 1.463924,
+      "lowPrice": 1.461296,
+      "closePrice": 1.461296,
+      "volume": 2600.07966147,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704920000,
+      "openPrice": 1.462627,
+      "highPrice": 1.462627,
+      "lowPrice": 1.457832,
+      "closePrice": 1.460000,
+      "volume": 56732.50395776,
+      "amount": 0
+    },
+    {
+      "endTime": 1622704980000,
+      "openPrice": 1.460653,
+      "highPrice": 1.460653,
+      "lowPrice": 1.459500,
+      "closePrice": 1.459501,
+      "volume": 2377.94499970,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705040000,
+      "openPrice": 1.459500,
+      "highPrice": 1.459727,
+      "lowPrice": 1.459299,
+      "closePrice": 1.459727,
+      "volume": 1497.38374600,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705100000,
+      "openPrice": 1.459661,
+      "highPrice": 1.459661,
+      "lowPrice": 1.457124,
+      "closePrice": 1.457124,
+      "volume": 20225.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705160000,
+      "openPrice": 1.459169,
+      "highPrice": 1.459169,
+      "lowPrice": 1.458812,
+      "closePrice": 1.459000,
+      "volume": 46536.56391869,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705220000,
+      "openPrice": 1.459000,
+      "highPrice": 1.459000,
+      "lowPrice": 1.458999,
+      "closePrice": 1.458999,
+      "volume": 817.13855911,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705280000,
+      "openPrice": 1.459000,
+      "highPrice": 1.459000,
+      "lowPrice": 1.458289,
+      "closePrice": 1.458289,
+      "volume": 50476.43604900,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705340000,
+      "openPrice": 1.458155,
+      "highPrice": 1.458155,
+      "lowPrice": 1.457569,
+      "closePrice": 1.458032,
+      "volume": 180.51233715,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705400000,
+      "openPrice": 1.458462,
+      "highPrice": 1.458805,
+      "lowPrice": 1.457713,
+      "closePrice": 1.457713,
+      "volume": 1223.78391967,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705460000,
+      "openPrice": 1.458632,
+      "highPrice": 1.459000,
+      "lowPrice": 1.457499,
+      "closePrice": 1.458999,
+      "volume": 51121.64316099,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705520000,
+      "openPrice": 1.458999,
+      "highPrice": 1.460746,
+      "lowPrice": 1.458999,
+      "closePrice": 1.460746,
+      "volume": 62037.13931227,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705580000,
+      "openPrice": 1.460422,
+      "highPrice": 1.460422,
+      "lowPrice": 1.459416,
+      "closePrice": 1.459501,
+      "volume": 16799.64371999,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705640000,
+      "openPrice": 1.460000,
+      "highPrice": 1.460000,
+      "lowPrice": 1.459999,
+      "closePrice": 1.460000,
+      "volume": 384.52459774,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705700000,
+      "openPrice": 1.459999,
+      "highPrice": 1.461870,
+      "lowPrice": 1.459806,
+      "closePrice": 1.461220,
+      "volume": 80010.96562944,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705760000,
+      "openPrice": 1.461333,
+      "highPrice": 1.462073,
+      "lowPrice": 1.461333,
+      "closePrice": 1.461444,
+      "volume": 11862.51920537,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705820000,
+      "openPrice": 1.461317,
+      "highPrice": 1.461879,
+      "lowPrice": 1.461317,
+      "closePrice": 1.461553,
+      "volume": 212.25672240,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705880000,
+      "openPrice": 1.460316,
+      "highPrice": 1.460654,
+      "lowPrice": 1.460316,
+      "closePrice": 1.460654,
+      "volume": 295.92047600,
+      "amount": 0
+    },
+    {
+      "endTime": 1622705940000,
+      "openPrice": 1.460914,
+      "highPrice": 1.460914,
+      "lowPrice": 1.460914,
+      "closePrice": 1.460914,
+      "volume": 30.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706000000,
+      "openPrice": 1.462000,
+      "highPrice": 1.462000,
+      "lowPrice": 1.461842,
+      "closePrice": 1.461842,
+      "volume": 23.93211500,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706060000,
+      "openPrice": 1.461173,
+      "highPrice": 1.461173,
+      "lowPrice": 1.460955,
+      "closePrice": 1.460955,
+      "volume": 246.77655497,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706120000,
+      "openPrice": 1.461249,
+      "highPrice": 1.461761,
+      "lowPrice": 1.461124,
+      "closePrice": 1.461124,
+      "volume": 1957.49420000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706180000,
+      "openPrice": 1.461753,
+      "highPrice": 1.462000,
+      "lowPrice": 1.461241,
+      "closePrice": 1.461241,
+      "volume": 3408.16039022,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706240000,
+      "openPrice": 1.461251,
+      "highPrice": 1.461251,
+      "lowPrice": 1.461187,
+      "closePrice": 1.461187,
+      "volume": 49.99527000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706300000,
+      "openPrice": 1.461112,
+      "highPrice": 1.461813,
+      "lowPrice": 1.461112,
+      "closePrice": 1.461813,
+      "volume": 45.81162000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706360000,
+      "openPrice": 1.461296,
+      "highPrice": 1.461801,
+      "lowPrice": 1.461296,
+      "closePrice": 1.461801,
+      "volume": 94.96000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706420000,
+      "openPrice": 1.461999,
+      "highPrice": 1.463078,
+      "lowPrice": 1.461870,
+      "closePrice": 1.463078,
+      "volume": 11710.37658308,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706480000,
+      "openPrice": 1.462999,
+      "highPrice": 1.462999,
+      "lowPrice": 1.462875,
+      "closePrice": 1.462875,
+      "volume": 1067.00227614,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706540000,
+      "openPrice": 1.463051,
+      "highPrice": 1.463051,
+      "lowPrice": 1.461870,
+      "closePrice": 1.461870,
+      "volume": 18294.36287101,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706600000,
+      "openPrice": 1.461296,
+      "highPrice": 1.461773,
+      "lowPrice": 1.461228,
+      "closePrice": 1.461773,
+      "volume": 430.93861084,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706660000,
+      "openPrice": 1.462000,
+      "highPrice": 1.463097,
+      "lowPrice": 1.462000,
+      "closePrice": 1.463097,
+      "volume": 12956.14070220,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706720000,
+      "openPrice": 1.461799,
+      "highPrice": 1.462999,
+      "lowPrice": 1.460000,
+      "closePrice": 1.460001,
+      "volume": 34862.81760521,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706780000,
+      "openPrice": 1.460001,
+      "highPrice": 1.460783,
+      "lowPrice": 1.460000,
+      "closePrice": 1.460783,
+      "volume": 837.04634543,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706840000,
+      "openPrice": 1.460984,
+      "highPrice": 1.461575,
+      "lowPrice": 1.460700,
+      "closePrice": 1.460700,
+      "volume": 1748.85260526,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706900000,
+      "openPrice": 1.460700,
+      "highPrice": 1.460700,
+      "lowPrice": 1.460700,
+      "closePrice": 1.460700,
+      "volume": 217.13062328,
+      "amount": 0
+    },
+    {
+      "endTime": 1622706960000,
+      "openPrice": 1.460701,
+      "highPrice": 1.460701,
+      "lowPrice": 1.459000,
+      "closePrice": 1.459000,
+      "volume": 17165.97430172,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707020000,
+      "openPrice": 1.457769,
+      "highPrice": 1.458107,
+      "lowPrice": 1.456761,
+      "closePrice": 1.456761,
+      "volume": 3147.67141000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707080000,
+      "openPrice": 1.456999,
+      "highPrice": 1.459000,
+      "lowPrice": 1.456999,
+      "closePrice": 1.458928,
+      "volume": 1708.54204999,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707140000,
+      "openPrice": 1.458999,
+      "highPrice": 1.459836,
+      "lowPrice": 1.458549,
+      "closePrice": 1.458549,
+      "volume": 733.38613938,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707200000,
+      "openPrice": 1.458181,
+      "highPrice": 1.459277,
+      "lowPrice": 1.458181,
+      "closePrice": 1.459277,
+      "volume": 574.70911482,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707260000,
+      "openPrice": 1.459428,
+      "highPrice": 1.459428,
+      "lowPrice": 1.458974,
+      "closePrice": 1.458974,
+      "volume": 309.77758358,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707320000,
+      "openPrice": 1.458501,
+      "highPrice": 1.458501,
+      "lowPrice": 1.458500,
+      "closePrice": 1.458500,
+      "volume": 10105.32426100,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707380000,
+      "openPrice": 1.456853,
+      "highPrice": 1.460655,
+      "lowPrice": 1.456700,
+      "closePrice": 1.459901,
+      "volume": 9950.26780623,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707440000,
+      "openPrice": 1.459901,
+      "highPrice": 1.459901,
+      "lowPrice": 1.459901,
+      "closePrice": 1.459901,
+      "volume": 0E-8,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707500000,
+      "openPrice": 1.460999,
+      "highPrice": 1.460999,
+      "lowPrice": 1.460820,
+      "closePrice": 1.460925,
+      "volume": 1971.80628797,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707560000,
+      "openPrice": 1.461000,
+      "highPrice": 1.461000,
+      "lowPrice": 1.461000,
+      "closePrice": 1.461000,
+      "volume": 913.50586200,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707620000,
+      "openPrice": 1.461000,
+      "highPrice": 1.464000,
+      "lowPrice": 1.461000,
+      "closePrice": 1.464000,
+      "volume": 4027.58009977,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707680000,
+      "openPrice": 1.463999,
+      "highPrice": 1.466234,
+      "lowPrice": 1.463999,
+      "closePrice": 1.465100,
+      "volume": 1729.13480348,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707740000,
+      "openPrice": 1.465082,
+      "highPrice": 1.465082,
+      "lowPrice": 1.464541,
+      "closePrice": 1.464642,
+      "volume": 3373.64584073,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707800000,
+      "openPrice": 1.464998,
+      "highPrice": 1.466825,
+      "lowPrice": 1.464998,
+      "closePrice": 1.466825,
+      "volume": 1005.33293936,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707860000,
+      "openPrice": 1.466825,
+      "highPrice": 1.468499,
+      "lowPrice": 1.466825,
+      "closePrice": 1.468208,
+      "volume": 3759.05204543,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707920000,
+      "openPrice": 1.468066,
+      "highPrice": 1.468066,
+      "lowPrice": 1.467432,
+      "closePrice": 1.467432,
+      "volume": 2693.22688928,
+      "amount": 0
+    },
+    {
+      "endTime": 1622707980000,
+      "openPrice": 1.466824,
+      "highPrice": 1.466824,
+      "lowPrice": 1.466553,
+      "closePrice": 1.466564,
+      "volume": 1168.64234106,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708040000,
+      "openPrice": 1.466315,
+      "highPrice": 1.466315,
+      "lowPrice": 1.466315,
+      "closePrice": 1.466315,
+      "volume": 16.87494500,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708100000,
+      "openPrice": 1.466315,
+      "highPrice": 1.466315,
+      "lowPrice": 1.466314,
+      "closePrice": 1.466315,
+      "volume": 435.05100857,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708160000,
+      "openPrice": 1.466315,
+      "highPrice": 1.470000,
+      "lowPrice": 1.466315,
+      "closePrice": 1.470000,
+      "volume": 10724.28308300,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708220000,
+      "openPrice": 1.468802,
+      "highPrice": 1.469929,
+      "lowPrice": 1.468802,
+      "closePrice": 1.469929,
+      "volume": 1187.22180884,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708280000,
+      "openPrice": 1.469631,
+      "highPrice": 1.470000,
+      "lowPrice": 1.469001,
+      "closePrice": 1.469247,
+      "volume": 2012.93674654,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708340000,
+      "openPrice": 1.469323,
+      "highPrice": 1.470000,
+      "lowPrice": 1.469323,
+      "closePrice": 1.470000,
+      "volume": 3956.45216849,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708400000,
+      "openPrice": 1.470000,
+      "highPrice": 1.470000,
+      "lowPrice": 1.470000,
+      "closePrice": 1.470000,
+      "volume": 83.62895000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708460000,
+      "openPrice": 1.470000,
+      "highPrice": 1.470000,
+      "lowPrice": 1.470000,
+      "closePrice": 1.470000,
+      "volume": 3261.11221873,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708520000,
+      "openPrice": 1.469944,
+      "highPrice": 1.470000,
+      "lowPrice": 1.469867,
+      "closePrice": 1.470000,
+      "volume": 2763.89959286,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708580000,
+      "openPrice": 1.470000,
+      "highPrice": 1.470000,
+      "lowPrice": 1.469999,
+      "closePrice": 1.470000,
+      "volume": 1425.16771100,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708640000,
+      "openPrice": 1.470000,
+      "highPrice": 1.470366,
+      "lowPrice": 1.469445,
+      "closePrice": 1.470366,
+      "volume": 60923.52078105,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708700000,
+      "openPrice": 1.470379,
+      "highPrice": 1.470403,
+      "lowPrice": 1.470001,
+      "closePrice": 1.470001,
+      "volume": 1163.66373531,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708760000,
+      "openPrice": 1.470029,
+      "highPrice": 1.471403,
+      "lowPrice": 1.470029,
+      "closePrice": 1.470714,
+      "volume": 3853.20264800,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708820000,
+      "openPrice": 1.470673,
+      "highPrice": 1.470673,
+      "lowPrice": 1.469070,
+      "closePrice": 1.469070,
+      "volume": 51161.23839752,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708880000,
+      "openPrice": 1.469995,
+      "highPrice": 1.469995,
+      "lowPrice": 1.469217,
+      "closePrice": 1.469217,
+      "volume": 11400.00000000,
+      "amount": 0
+    },
+    {
+      "endTime": 1622708940000,
+      "openPrice": 1.469845,
+      "highPrice": 1.470477,
+      "lowPrice": 1.468997,
+      "closePrice": 1.468997,
+      "volume": 3668.90901179,
+      "amount": 0
+    },
+    {
+      "endTime": 1622709000000,
+      "openPrice": 1.469528,
+      "highPrice": 1.470381,
+      "lowPrice": 1.469431,
+      "closePrice": 1.470070,
+      "volume": 14593.71474372,
+      "amount": 0
+    },
+    {
+      "endTime": 1622709060000,
+      "openPrice": 1.470000,
+      "highPrice": 1.470000,
+      "lowPrice": 1.469971,
+      "closePrice": 1.469971,
+      "volume": 143.69868426,
+      "amount": 0
+    },
+    {
+      "endTime": 1622709120000,
+      "openPrice": 1.469870,
+      "highPrice": 1.469870,
+      "lowPrice": 1.469690,
+      "closePrice": 1.469690,
+      "volume": 3032.08337500,
+      "amount": 0
+    },
+    {
+      "endTime": 1622709180000,
+      "openPrice": 1.468940,
+      "highPrice": 1.469653,
+      "lowPrice": 1.468888,
+      "closePrice": 1.469338,
+      "volume": 12216.61015094,
+      "amount": 0
+    },
+    {
+      "endTime": 1622709240000,
+      "openPrice": 1.469404,
+      "highPrice": 1.469404,
+      "lowPrice": 1.469151,
+      "closePrice": 1.469151,
+      "volume": 856.35100100,
+      "amount": 0
+    },
+    {
+      "endTime": 1622709300000,
+      "openPrice": 1.469762,
+      "highPrice": 1.469763,
+      "lowPrice": 1.469447,
+      "closePrice": 1.469601,
+      "volume": 3049.09808486,
+      "amount": 0
+    },
+    {
+      "endTime": 1622709360000,
+      "openPrice": 1.469621,
+      "highPrice": 1.469640,
+      "lowPrice": 1.468587,
+      "closePrice": 1.468587,
+      "volume": 2611.01976086,
+      "amount": 0
+    },
+    {
+      "endTime": 1622709420000,
+      "openPrice": 1.468586,
+      "highPrice": 1.468586,
+      "lowPrice": 1.467407,
+      "closePrice": 1.467407,
+      "volume": 8168.27228654,
+      "amount": 0
+    },
+    {
+      "endTime": 1622709480000,
+      "openPrice": 1.468583,
+      "highPrice": 1.470000,
+      "lowPrice": 1.468559,
+      "closePrice": 1.469166,
+      "volume": 2534.08051127,
+      "amount": 0
+    },
+    {
+      "endTime": 1622709540000,
+      "openPrice": 1.469638,
+      "highPrice": 1.469833,
+      "lowPrice": 1.469037,
+      "closePrice": 1.469833,
+      "volume": 3355.97088448,
+      "amount": 0
+    },
+    {
+      "endTime": 1622709600000,
+      "openPrice": 1.469527,
+      "highPrice": 1.469527,
+      "lowPrice": 1.468730,
+      "closePrice": 1.468731,
+      "volume": 3089.45573774,
+      "amount": 0
+    },
+    {
+      "endTime": 1622709660000,
+      "openPrice": 1.468731,
+      "highPrice": 1.468731,
+      "lowPrice": 1.468731,
+      "closePrice": 1.468731,
+      "volume": 0E-8,
+      "amount": 0
+    }
+  ]
+}
