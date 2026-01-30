@@ -1162,8 +1162,7 @@ public class IntelligentTa4jOhlcBenchmarks {
 
     private Set<BarSeries> loadSeries() {
         List<String> folders = new LinkedList<>();
-        folders.add("C:\\Users\\Marc\\Documents\\Programmierung\\bxbot-working\\recordedMarketDataOhlc\\");
-        folders.add("D:\\Documents\\Programmierung\\bxbot\\recordedMarketDataOhlc\\");
+        folders.add("recordedMarketDataOhlc/ada/");
 
         IntelligentJsonSeriesLoader jsonLoader = new IntelligentJsonSeriesLoader(folders);
         return jsonLoader.loadRecordingsIntoSeries(interval);
